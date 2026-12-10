@@ -1,0 +1,436 @@
+{
+  "episode": 5,
+  "title": "My Daily Routine",
+  "russianTitle": "Мой распорядок дня",
+  "vietnameseTitle": "Lịch sinh hoạt hằng ngày",
+  "description": "Buổi sáng, công việc, bữa ăn, buổi tối và cuối tuần.",
+  "level": "A1–A2",
+  "audio": "../audio/lesson-05.mp3",
+  "duration": "10:30",
+  "segments": [
+    {
+      "start": 0.36,
+      "end": 10.879,
+      "ru": "Всем привет. Меня зовут Наташа. А меня зовут Катя.  И если вы изучаете русский язык, этот подкаст для",
+      "vi": "Xin chào mọi người. Tôi tên là Natasha. Còn tôi tên là Katya. Nếu bạn học tiếng Nga thì podcast này dành cho bạn."
+    },
+    {
+      "start": 10.88,
+      "end": 31.439,
+      "ru": "вас. Сегодня мы будем говорить о рутине. Рутина  — это то, что мы делаем каждый день, обычно",
+      "vi": "Hôm nay chúng ta sẽ nói về thói quen sinh hoạt. Đó là những việc chúng ta làm mỗi ngày..."
+    },
+    {
+      "start": 31.44,
+      "end": 44.719,
+      "ru": "в одинаковое время. Например, утром мы встаём,  умываемся, то есть моем лицо, завтракаем. Катя, у",
+      "vi": "thường vào cùng một thời điểm. Ví dụ buổi sáng chúng ta thức dậy, rửa mặt, ăn sáng. Katya, bạn có thói quen cố định không?"
+    },
+    {
+      "start": 44.719,
+      "end": 56.64,
+      "ru": "тебя есть рутина? Конечно, я думаю, что у каждого  человека есть рутина. Иногда человек говорит:",
+      "vi": "Tất nhiên, tôi nghĩ ai cũng có thói quen hằng ngày. Đôi khi người ta nói..."
+    },
+    {
+      "start": 56.64,
+      "end": 68.2,
+      "ru": "«Я свободный человек, я всё делаю спонтанно», но  я думаю, это неправда. Угу. Точно. Тогда давай",
+      "vi": "“Tôi tự do, tôi làm mọi việc ngẫu hứng”, nhưng tôi nghĩ điều đó không đúng. Ừ, chính xác. Vậy..."
+    },
+    {
+      "start": 68.2,
+      "end": 81.2,
+      "ru": "начнём с утра. Во сколько ты обычно встаёшь? А в  будние дни, то есть с понедельника по пятницу, я",
+      "vi": "hãy bắt đầu từ buổi sáng. Bạn thường thức dậy lúc mấy giờ? Vào ngày trong tuần, từ thứ Hai đến thứ Sáu, tôi..."
+    },
+    {
+      "start": 81.2,
+      "end": 96.24,
+      "ru": "обычно встаю в 8 часов. Мне не нужно ехать рано в  офис. Фух. Но м… Да, потому что я работаю дома, но",
+      "vi": "thường thức dậy lúc 8 giờ. Tôi không cần đi đến văn phòng sớm. Phù! Nhưng..."
+    },
+    {
+      "start": 96.84,
+      "end": 112.359,
+      "ru": "мне нужно рано начинать день, потому что я готовлю  уроки. Этот подкаст тоже. А ты? Я наоборот, я не",
+      "vi": "đúng vậy, vì tôi làm việc ở nhà, nhưng tôi cần bắt đầu ngày mới sớm vì phải soạn bài. Cả podcast này nữa. Còn bạn? Tôi thì ngược lại..."
+    },
+    {
+      "start": 112.359,
+      "end": 125.079,
+      "ru": "люблю рано вставать. Я сова. Сова — это человек,  который поздно ложится спать и поздно встаёт.",
+      "vi": "tôi không thích dậy sớm. Tôi là cú đêm. Cú đêm là người đi ngủ muộn và thức dậy muộn."
+    },
+    {
+      "start": 125.079,
+      "end": 137.719,
+      "ru": "Обычно я встаю в 9, иногда в половине десятого.  Угу. Да. Сова. Это отличное слово. И ещё есть",
+      "vi": "Thường tôi dậy lúc 9 giờ, đôi khi 9 giờ rưỡi. Ừ, cú đêm. Từ này hay đấy. Ngoài ra còn có..."
+    },
+    {
+      "start": 137.719,
+      "end": 149.759,
+      "ru": "жаворонок. Жаворонок — это человек, который рано  ложится спать и рано встаёт. Но, к сожалению, я",
+      "vi": "chim sơn ca. Chim sơn ca là người đi ngủ sớm và thức dậy sớm. Nhưng tiếc là tôi không phải chim sơn ca."
+    },
+    {
+      "start": 149.759,
+      "end": 163.359,
+      "ru": "не жаворонок. Я тоже люблю поздно вставать, но не  могу. Понимаю. А что ты делаешь утром? Расскажи,",
+      "vi": "Tôi cũng thích dậy muộn nhưng không thể. Tôi hiểu. Buổi sáng bạn làm gì? Kể cho tôi nghe nhé."
+    },
+    {
+      "start": 163.36,
+      "end": 176.6,
+      "ru": "пожалуйста. Угу. Сначала я делаю себе чай, потом  я умываюсь и готовлю завтрак для себя и для мужа.",
+      "vi": "Đầu tiên tôi pha trà, sau đó rửa mặt và chuẩn bị bữa sáng cho mình và chồng."
+    },
+    {
+      "start": 176.599,
+      "end": 189.319,
+      "ru": "Обычно на завтрак мы едим кашу, иногда мы едим  яйца, потому что мой муж любит такой завтрак.",
+      "vi": "Thông thường chúng tôi ăn cháo vào bữa sáng, đôi khi ăn trứng vì chồng tôi thích kiểu bữa sáng đó."
+    },
+    {
+      "start": 189.319,
+      "end": 200.879,
+      "ru": "Но, если честно, мне лень готовить яйца  часто. Ещё утром я иногда делаю тренировку,",
+      "vi": "Nhưng nói thật, tôi thường lười nấu trứng. Buổi sáng đôi khi tôi còn tập luyện..."
+    },
+    {
+      "start": 200.879,
+      "end": 215.719,
+      "ru": "но не всегда. Вау! Это очень продуктивное утро.  Моё утро не такое активное. Сначала я 20 минут",
+      "vi": "nhưng không phải ngày nào cũng vậy. Chà! Buổi sáng của bạn rất năng suất. Buổi sáng của tôi không năng động như thế."
+    },
+    {
+      "start": 215.719,
+      "end": 229.319,
+      "ru": "лежу в кровати и смотрю в телефон. Я знаю, что  это очень плохая привычка, но это моя рутина. Да,",
+      "vi": "Đầu tiên tôi nằm trên giường 20 phút và nhìn điện thoại. Tôi biết đó là thói quen xấu..."
+    },
+    {
+      "start": 229.319,
+      "end": 242.359,
+      "ru": "это очень честно. Да, спасибо. Я думаю, что многие  люди так делают, например, я. Но это не всё,",
+      "vi": "nhưng đó là nếp sinh hoạt của tôi. Rất thành thật. Cảm ơn. Tôi nghĩ nhiều người cũng làm vậy, ví dụ như tôi."
+    },
+    {
+      "start": 242.36,
+      "end": 256.72,
+      "ru": "что я делаю утром. Потом я иду на кухню, делаю  кофе и завтракаю. Я люблю завтракать медленно, без",
+      "vi": "Nhưng đó chưa phải tất cả việc tôi làm buổi sáng. Sau đó tôi vào bếp, pha cà phê và ăn sáng."
+    },
+    {
+      "start": 256.72,
+      "end": 271.08,
+      "ru": "спешки. Обычно я ем тост с авокадо или круассан.  И ещё, когда я пью кофе, я учу испанский, я",
+      "vi": "Tôi thích ăn sáng chậm rãi, không vội vàng. Thường tôi ăn bánh mì nướng với bơ hoặc bánh sừng bò..."
+    },
+    {
+      "start": 271.079,
+      "end": 286.359,
+      "ru": "слушаю подкасты. Это отличная привычка. А что ты…  Спасибо. А что ты делаешь днём? Днём я работаю. Я",
+      "vi": "Khi uống cà phê tôi học tiếng Tây Ban Nha và nghe podcast. Thói quen tuyệt vời. Còn bạn làm gì..."
+    },
+    {
+      "start": 286.36,
+      "end": 301.4,
+      "ru": "преподаю русский язык онлайн. Ещё я снимаю видео  для Ютуба и пишу тексты. В Испании люди обычно",
+      "vi": "vào ban ngày? Ban ngày tôi làm việc. Tôi dạy tiếng Nga trực tuyến, quay video YouTube và viết bài."
+    },
+    {
+      "start": 301.399,
+      "end": 316.039,
+      "ru": "обедают поздно, в 2 или в 3 часа. И я тоже начала  обедать поздно. Ага. Тлетворное влияние Запада.",
+      "vi": "Ở Tây Ban Nha mọi người thường ăn trưa muộn, lúc 2 hoặc 3 giờ. Tôi cũng bắt đầu ăn trưa muộn."
+    },
+    {
+      "start": 316.04,
+      "end": 327.24,
+      "ru": "Это очень трудная фраза. Не волнуйтесь, если  вы её не поняли. Это фраза из старого фильма,",
+      "vi": "Đúng là ảnh hưởng tiêu cực của phương Tây. Cụm này khá khó. Đừng lo nếu bạn chưa hiểu."
+    },
+    {
+      "start": 327.24,
+      "end": 340.759,
+      "ru": "и мы используем её, когда хотим в шутку или  иронически сказать, что западные страны негативно",
+      "vi": "Đây là câu nói trong một bộ phim cũ, dùng đùa hoặc mỉa mai rằng các nước phương Tây..."
+    },
+    {
+      "start": 340.759,
+      "end": 351.56,
+      "ru": "повлияли на человека. Да, точно. Интересная  информация об Испании, потому что в России обычно",
+      "vi": "đã ảnh hưởng xấu đến một người. Đúng vậy. Thông tin thú vị về Tây Ban Nha, vì ở Nga..."
+    },
+    {
+      "start": 351.56,
+      "end": 363.839,
+      "ru": "люди обедают в час или в два, но я обычно вообще  не обедаю, потому что не хочу есть в это время.",
+      "vi": "mọi người thường ăn trưa lúc 1 hoặc 2 giờ, nhưng tôi thường không ăn trưa vì lúc đó không muốn ăn."
+    },
+    {
+      "start": 364.399,
+      "end": 377.479,
+      "ru": "Днём я тоже работаю, я преподаю русский язык и  заканчиваю обычно в 8 или в 9 вечера. Конечно,",
+      "vi": "Ban ngày tôi cũng làm việc, dạy tiếng Nga và thường kết thúc lúc 8 hoặc 9 giờ tối."
+    },
+    {
+      "start": 377.48,
+      "end": 388.319,
+      "ru": "я устаю и уже не хочу гулять или делать что-то  активное. Очень тебя понимаю. А что ты делаешь",
+      "vi": "Tất nhiên tôi mệt và không còn muốn đi dạo hay làm việc gì năng động. Tôi rất hiểu bạn. Sau giờ làm bạn làm gì?"
+    },
+    {
+      "start": 388.319,
+      "end": 401.319,
+      "ru": "после работы? Угу. Вечером я готовлю или заказываю  ужин из ресторана. Мы ужинаем вместе с мужем и",
+      "vi": "Buổi tối tôi nấu ăn hoặc đặt bữa tối từ nhà hàng. Tôi ăn tối cùng chồng và..."
+    },
+    {
+      "start": 401.319,
+      "end": 415.959,
+      "ru": "разговариваем о нашем дне. Потом мы обычно смотрим  сериал «Офис», а в 12 я ложусь спать. Мм. А у меня",
+      "vi": "trò chuyện về ngày của chúng tôi. Sau đó chúng tôi thường xem phim bộ “The Office”, rồi lúc 12 giờ tôi đi ngủ."
+    },
+    {
+      "start": 415.959,
+      "end": 428.439,
+      "ru": "вечер — это самое продуктивное время. Иногда я  работаю до 9 вечера, потом я ужинаю, может быть,",
+      "vi": "Ừm. Còn với tôi, buổi tối là thời gian năng suất nhất. Đôi khi tôi làm việc đến 9 giờ tối, rồi ăn tối..."
+    },
+    {
+      "start": 428.439,
+      "end": 439.56,
+      "ru": "смотрю фильм или футбольный матч и ложусь спать  поздно, в час ночи. У, в час ночи — это, конечно,",
+      "vi": "có thể xem phim hoặc trận bóng đá và đi ngủ muộn, lúc 1 giờ sáng. Một giờ sáng thì không tốt cho sức khỏe."
+    },
+    {
+      "start": 439.56,
+      "end": 453.079,
+      "ru": "плохо для здоровья. Да, я знаю. Слушай, ну а  в выходные у тебя такая же рутина? Нет, совсем",
+      "vi": "Đúng, tôi biết. Cuối tuần bạn có giữ thói quen như vậy không? Không, hoàn toàn khác."
+    },
+    {
+      "start": 453.079,
+      "end": 465.0,
+      "ru": "нет. В выходные у меня нет будильника. Будильник  — это часы или телефон, приложение на телефоне,",
+      "vi": "Cuối tuần tôi không đặt báo thức. Báo thức là đồng hồ hoặc ứng dụng điện thoại..."
+    },
+    {
+      "start": 465.0,
+      "end": 479.68,
+      "ru": "которые звонят утром, когда нужно вставать. В  субботу я работаю, но в воскресенье я долго сплю,",
+      "vi": "reo vào buổi sáng khi cần thức dậy. Thứ Bảy tôi làm việc, nhưng Chủ nhật tôi ngủ lâu..."
+    },
+    {
+      "start": 479.68,
+      "end": 490.28,
+      "ru": "встречаюсь с друзьями, хожу на пляж. А что ты  делаешь в выходные? Я в выходные тоже встаю в 8",
+      "vi": "gặp bạn bè và đi biển. Còn bạn làm gì cuối tuần? Tôi cũng dậy lúc 8 giờ..."
+    },
+    {
+      "start": 490.279,
+      "end": 501.359,
+      "ru": "утра. Я думаю, мой организм уже привык к этому. Но  в выходные я не работаю, поэтому мы с мужем часто",
+      "vi": "vì có lẽ cơ thể tôi đã quen. Nhưng cuối tuần tôi không làm việc, nên tôi và chồng thường..."
+    },
+    {
+      "start": 501.36,
+      "end": 510.96,
+      "ru": "ездим в разные города. Хорошо, давай сыграем в  игру. Я буду говорить фразу, а ты будешь говорить,",
+      "vi": "đi đến các thành phố khác nhau. Được rồi, chúng ta chơi trò chơi nhé. Tôi sẽ nói một câu và bạn nói..."
+    },
+    {
+      "start": 510.959,
+      "end": 525.0,
+      "ru": "ты согласна или нет. Давай. Итак, первая фраза.  Рутина — это скучно. Угу. Нет, я не согласна.",
+      "vi": "bạn đồng ý hay không. Câu đầu tiên: thói quen hằng ngày thật nhàm chán. Tôi không đồng ý."
+    },
+    {
+      "start": 525.0,
+      "end": 533.399,
+      "ru": "Мне кажется, рутина даёт стабильность.  Когда у меня есть рутина, я спокойная,",
+      "vi": "Tôi nghĩ thói quen tạo ra sự ổn định. Khi có lịch sinh hoạt, tôi bình tĩnh hơn..."
+    },
+    {
+      "start": 533.399,
+      "end": 545.36,
+      "ru": "у меня меньше стресса. Ну, конечно, иногда  нужно делать что-то интересное и необычное. Да,",
+      "vi": "và ít căng thẳng hơn. Dĩ nhiên đôi khi cần làm điều gì thú vị và khác thường. Đúng..."
+    },
+    {
+      "start": 545.36,
+      "end": 557.639,
+      "ru": "я с тобой согласна. Следующая фраза. Успешные  люди всегда встают в 5 утра. Я думаю,",
+      "vi": "tôi đồng ý với bạn. Câu tiếp theo: người thành công luôn thức dậy lúc 5 giờ sáng. Tôi nghĩ..."
+    },
+    {
+      "start": 557.639,
+      "end": 570.84,
+      "ru": "это миф. Я читала, что у каждого человека свой  ритм. Если ты сова, ты можешь вставать поздно,",
+      "vi": "đó là chuyện hoang đường. Mỗi người có nhịp sinh học riêng. Nếu bạn là cú đêm, bạn có thể dậy muộn..."
+    },
+    {
+      "start": 570.84,
+      "end": 581.879,
+      "ru": "но работать продуктивно вечером и быть успешным  человеком. Ура! Это хорошая новость для меня. Ну",
+      "vi": "nhưng vẫn làm việc hiệu quả vào buổi tối và thành công. Hoan hô! Tin tốt cho tôi. Còn câu dành cho bạn: cần làm..."
+    },
+    {
+      "start": 581.879,
+      "end": 594.36,
+      "ru": "а теперь фраза для тебя. Нужно каждый день делать  одно и то же. Нет, я так не думаю. Мне кажется,",
+      "vi": "cùng một việc mỗi ngày. Không, tôi không nghĩ vậy. Một thói quen tốt giống như kế hoạch..."
+    },
+    {
+      "start": 594.36,
+      "end": 607.56,
+      "ru": "что хорошая рутина — это как план. Она помогает,  но её можно менять. Угу. Хорошо сказано. Спасибо.",
+      "vi": "nó giúp ích nhưng có thể thay đổi. Nói hay lắm. Cảm ơn."
+    },
+    {
+      "start": 608.279,
+      "end": 624.879,
+      "ru": "Ну, я думаю, теперь вы больше знаете о нашем  дне. И вопрос для вас: расскажите о вашей рутине.",
+      "vi": "Tôi nghĩ giờ các bạn đã biết nhiều hơn về một ngày của chúng tôi. Câu hỏi: hãy kể về lịch sinh hoạt của bạn."
+    }
+  ],
+  "vocab": [
+    {
+      "ru": "рути́на",
+      "vi": "thói quen/lịch sinh hoạt hằng ngày",
+      "note": "danh từ giống cái"
+    },
+    {
+      "ru": "ка́ждый день",
+      "vi": "mỗi ngày",
+      "note": "cụm trạng từ"
+    },
+    {
+      "ru": "встава́ть",
+      "vi": "thức dậy",
+      "note": "động từ chưa hoàn thành"
+    },
+    {
+      "ru": "умыва́ться",
+      "vi": "rửa mặt",
+      "note": "động từ phản thân"
+    },
+    {
+      "ru": "завтра́к",
+      "vi": "bữa sáng",
+      "note": "danh từ giống đực"
+    },
+    {
+      "ru": "бу́дний день",
+      "vi": "ngày trong tuần",
+      "note": "cụm danh từ"
+    },
+    {
+      "ru": "ра́но",
+      "vi": "sớm",
+      "note": "trạng từ"
+    },
+    {
+      "ru": "рабо́тать до́ма",
+      "vi": "làm việc tại nhà",
+      "note": "cụm động từ"
+    },
+    {
+      "ru": "сова́",
+      "vi": "cú đêm",
+      "note": "danh từ giống cái"
+    },
+    {
+      "ru": "жаворо́нок",
+      "vi": "chim sơn ca; người dậy sớm",
+      "note": "danh từ giống đực"
+    },
+    {
+      "ru": "поздно́",
+      "vi": "muộn",
+      "note": "trạng từ"
+    },
+    {
+      "ru": "трени́ровка",
+      "vi": "buổi tập luyện",
+      "note": "danh từ giống cái"
+    },
+    {
+      "ru": "продукти́вный",
+      "vi": "năng suất",
+      "note": "tính từ"
+    },
+    {
+      "ru": "без спе́шки",
+      "vi": "không vội vàng",
+      "note": "cụm trạng từ"
+    },
+    {
+      "ru": "обе́дать",
+      "vi": "ăn trưa",
+      "note": "động từ chưa hoàn thành"
+    },
+    {
+      "ru": "ужи́нать",
+      "vi": "ăn tối",
+      "note": "động từ chưa hoàn thành"
+    },
+    {
+      "ru": "выходны́е",
+      "vi": "ngày cuối tuần/ngày nghỉ",
+      "note": "danh từ số nhiều"
+    },
+    {
+      "ru": "бу́дильник",
+      "vi": "đồng hồ báo thức",
+      "note": "danh từ giống đực"
+    }
+  ],
+  "patterns": [
+    {
+      "ru": "Во сколько ты обычно…?",
+      "vi": "Bạn thường làm việc gì lúc mấy giờ?"
+    },
+    {
+      "ru": "сначала…, потом…",
+      "vi": "đầu tiên…, sau đó…"
+    },
+    {
+      "ru": "мне нужно + infinitive",
+      "vi": "Tôi cần phải…"
+    },
+    {
+      "ru": "я привык(ла) к…",
+      "vi": "Tôi đã quen với…; к + cách 3."
+    },
+    {
+      "ru": "после работы",
+      "vi": "sau giờ làm; после + cách 2."
+    },
+    {
+      "ru": "раз в месяц / два раза в неделю",
+      "vi": "mỗi tháng một lần / hai lần một tuần."
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Tôi thức dậy lúc 8 giờ.",
+      "answer": "встаю"
+    },
+    {
+      "prompt": "Tôi làm việc tại nhà.",
+      "answer": "работаю"
+    },
+    {
+      "prompt": "cú đêm",
+      "answer": "сова"
+    },
+    {
+      "prompt": "đồng hồ báo thức",
+      "answer": "будильник"
+    }
+  ]
+}

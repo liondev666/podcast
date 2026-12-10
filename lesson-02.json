@@ -1,0 +1,564 @@
+{
+  "id": "lesson-02",
+  "title": "Talk About the Weather",
+  "title_ru": "Поговорим о погоде",
+  "level": "A1–A2",
+  "duration": "7 phút 05 giây",
+  "audio": "../audio/lesson-02.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 3.2,
+      "ru": "Всем привет. Меня зовут Наташа.",
+      "vi": "Xin chào mọi người. Tôi tên là Natasha."
+    },
+    {
+      "id": 2,
+      "start": 3.759,
+      "end": 10.0,
+      "ru": "А меня зовут Катя. И если вы изучаете русский язык, этот подкаст для вас.",
+      "vi": "Còn tôi tên là Katya. Và nếu bạn đang học tiếng Nga, podcast này dành cho bạn."
+    },
+    {
+      "id": 3,
+      "start": 19.6,
+      "end": 33.52,
+      "ru": "Сейчас октябрь. Осень. В моём родном городе, в России, уже холодно. И там уже был первый снег.",
+      "vi": "Bây giờ là tháng Mười. Mùa thu. Ở quê tôi tại Nga, trời đã lạnh. Và ở đó tuyết đầu mùa đã rơi."
+    },
+    {
+      "id": 4,
+      "start": 34.079,
+      "end": 46.56,
+      "ru": "Ааа, так рано? Ужасно. Да, моя семья тоже была в шоке, потому что снег в сентябре — это",
+      "vi": "Ồ, sớm vậy sao? Thật khủng khiếp. Đúng vậy, gia đình tôi cũng rất sốc, bởi vì tuyết rơi vào tháng Chín là…"
+    },
+    {
+      "id": 5,
+      "start": 46.56,
+      "end": 57.2,
+      "ru": "нетипичная погода для Перми. Пермь — это мой родной город, который находится на Урале.",
+      "vi": "…kiểu thời tiết không điển hình ở Perm. Perm là quê hương của tôi, nằm ở vùng Ural."
+    },
+    {
+      "id": 6,
+      "start": 59.28,
+      "end": 69.439,
+      "ru": "А какая типичная погода в Перми? В октябре обычно прохладно, то есть чуть-чуть холодно.",
+      "vi": "Thời tiết điển hình ở Perm như thế nào? Tháng Mười thường se lạnh, nghĩa là hơi lạnh một chút."
+    },
+    {
+      "id": 7,
+      "start": 70.07900000000001,
+      "end": 82.599,
+      "ru": "Плюс 10, плюс 8°. В ноябре уже идёт снег, и зимой, конечно, очень много снега,",
+      "vi": "Nhiệt độ khoảng +10, +8 độ. Sang tháng Mười Một tuyết bắt đầu rơi, và vào mùa đông, tất nhiên, có rất nhiều tuyết."
+    },
+    {
+      "id": 8,
+      "start": 82.599,
+      "end": 97.679,
+      "ru": "и может быть очень холодно, например −30°. А какая погода летом? Летом может быть жарко,",
+      "vi": "Và trời có thể rất lạnh, chẳng hạn −30 độ. Còn mùa hè thời tiết thế nào? Mùa hè có thể nóng,"
+    },
+    {
+      "id": 9,
+      "start": 97.68,
+      "end": 113.68,
+      "ru": "+30°. Но обычно такая жаркая погода недолго, немного времени. Средняя температура летом +25°,",
+      "vi": "+30 độ. Nhưng thường thời tiết nóng như vậy không kéo dài, chỉ trong một khoảng thời gian ngắn. Nhiệt độ trung bình mùa hè là +25 độ,"
+    },
+    {
+      "id": 10,
+      "start": 114.92,
+      "end": 125.359,
+      "ru": "тепло и очень комфортно. Да, это интересный факт, потому что иногда иностранцы,",
+      "vi": "trời ấm áp và rất dễ chịu. Đúng, đây là một sự thật thú vị, bởi vì đôi khi người nước ngoài,"
+    },
+    {
+      "id": 11,
+      "start": 125.359,
+      "end": 135.56,
+      "ru": "люди из других стран, думают, что в России всегда очень холодно. Но это неправда.",
+      "vi": "những người đến từ các quốc gia khác, nghĩ rằng ở Nga lúc nào cũng rất lạnh. Nhưng điều đó không đúng."
+    },
+    {
+      "id": 12,
+      "start": 135.56,
+      "end": 147.75900000000001,
+      "ru": "В России есть разные регионы и разная погода. Да, точно. А какая погода в твоём родном городе?",
+      "vi": "Ở Nga có nhiều vùng khác nhau và thời tiết cũng khác nhau. Đúng vậy. Còn thời tiết ở quê bạn thì thế nào?"
+    },
+    {
+      "id": 13,
+      "start": 149.199,
+      "end": 158.399,
+      "ru": "Мой родной город — Ульяновск. Он тоже находится в России, на реке Волге.",
+      "vi": "Quê tôi là Ulyanovsk. Thành phố này cũng nằm ở Nga, bên sông Volga."
+    },
+    {
+      "id": 14,
+      "start": 158.4,
+      "end": 168.52,
+      "ru": "И я могу сказать, что климат там похож на климат в Перми. Там тоже может быть",
+      "vi": "Và tôi có thể nói rằng khí hậu ở đó giống với khí hậu ở Perm. Ở đó cũng có thể…"
+    },
+    {
+      "id": 15,
+      "start": 168.52,
+      "end": 179.52,
+      "ru": "очень холодно зимой и очень жарко летом. Но сейчас ты живёшь не в Ульяновске, так?",
+      "vi": "…rất lạnh vào mùa đông và rất nóng vào mùa hè. Nhưng hiện giờ bạn không sống ở Ulyanovsk nữa, đúng không?"
+    },
+    {
+      "id": 16,
+      "start": 181.039,
+      "end": 190.319,
+      "ru": "Так, верно. Сейчас я живу в Испании. Супер. Расскажи, пожалуйста, о погоде там.",
+      "vi": "Đúng, chính xác. Hiện giờ tôi sống ở Tây Ban Nha. Tuyệt! Hãy kể cho tôi nghe về thời tiết ở đó nhé."
+    },
+    {
+      "id": 17,
+      "start": 192.039,
+      "end": 206.75900000000001,
+      "ru": "В Испании тоже есть разные регионы. Там, где живу я, летом очень жарко. Может быть плюс 35 градусов.",
+      "vi": "Ở Tây Ban Nha cũng có nhiều vùng khác nhau. Ở nơi tôi sống, mùa hè rất nóng. Nhiệt độ có thể lên tới +35 độ."
+    },
+    {
+      "id": 18,
+      "start": 207.28,
+      "end": 219.92000000000002,
+      "ru": "А зимой плюс 15 градусов. Здесь очень много солнечных дней, то есть дней, когда светит солнце.",
+      "vi": "Còn mùa đông khoảng +15 độ. Ở đây có rất nhiều ngày nắng, tức là những ngày mặt trời chiếu sáng."
+    },
+    {
+      "id": 19,
+      "start": 222.12,
+      "end": 233.36,
+      "ru": "Я тоже сейчас живу не в России. Я живу в Албании. Это маленькая страна на Балканах. И климат,",
+      "vi": "Hiện giờ tôi cũng không sống ở Nga. Tôi sống ở Albania. Đây là một đất nước nhỏ ở vùng Balkan. Và khí hậu…"
+    },
+    {
+      "id": 20,
+      "start": 233.36,
+      "end": 243.68,
+      "ru": "и хорошая погода — это большой плюс жизни в этой стране. Зимой здесь тоже не очень холодно,",
+      "vi": "…cùng thời tiết đẹp là một lợi thế lớn khi sống ở đất nước này. Mùa đông ở đây cũng không quá lạnh,"
+    },
+    {
+      "id": 21,
+      "start": 245.159,
+      "end": 258.879,
+      "ru": "+10…+15°. А осенью и весной тёплая погода длится долго. Но я ненавижу лето в Албании.",
+      "vi": "Khoảng +10 đến +15 độ. Còn vào mùa thu và mùa xuân, thời tiết ấm áp kéo dài khá lâu. Nhưng tôi ghét mùa hè ở Albania."
+    },
+    {
+      "id": 22,
+      "start": 260.439,
+      "end": 271.92,
+      "ru": "Почему? Что тебе не нравится? Ах. Раньше я думала, что жаркая погода — это так классно.",
+      "vi": "Tại sao? Bạn không thích điều gì? À. Trước đây tôi nghĩ thời tiết nóng thật tuyệt."
+    },
+    {
+      "id": 23,
+      "start": 272.56,
+      "end": 282.0,
+      "ru": "Но сейчас я понимаю, что жара — это не моё, то есть мне не нравится, когда жарко.",
+      "vi": "Nhưng bây giờ tôi hiểu rằng cái nóng không hợp với tôi, nghĩa là tôi không thích khi trời nóng."
+    },
+    {
+      "id": 24,
+      "start": 282.68,
+      "end": 297.079,
+      "ru": "А в Албании летом каждый день очень-очень жарко, +35 или +40°. И мне не помогает даже море.",
+      "vi": "Ở Albania, vào mùa hè ngày nào cũng rất nóng, +35 hoặc +40 độ. Ngay cả biển cũng không giúp tôi thấy dễ chịu hơn."
+    },
+    {
+      "id": 25,
+      "start": 298.15999999999997,
+      "end": 310.36,
+      "ru": "М-м. А я, наоборот, очень люблю жаркую погоду. Мне нравится, что я могу весь день быть на пляже,",
+      "vi": "Ừm. Còn tôi thì ngược lại, tôi rất thích thời tiết nóng. Tôi thích việc mình có thể ở cả ngày trên bãi biển,"
+    },
+    {
+      "id": 26,
+      "start": 310.36,
+      "end": 320.759,
+      "ru": "плавать в море, носить удобную одежду, есть мороженое или пить, например, коктейли. И,",
+      "vi": "bơi ở biển, mặc quần áo thoải mái, ăn kem hoặc uống, chẳng hạn, cocktail. Và…"
+    },
+    {
+      "id": 27,
+      "start": 320.759,
+      "end": 332.92,
+      "ru": "конечно, я очень люблю, когда на улице солнечно. Да, с этим я точно согласна. Я тоже люблю, когда",
+      "vi": "tất nhiên, tôi rất thích khi ngoài trời có nắng. Đúng, về điều này tôi hoàn toàn đồng ý. Tôi cũng thích khi…"
+    },
+    {
+      "id": 28,
+      "start": 332.92,
+      "end": 346.12,
+      "ru": "есть солнце. Я думаю, что солнечная погода даёт мне энергию и мотивацию. Поэтому, когда я жила в",
+      "vi": "…có nắng. Tôi nghĩ thời tiết nắng mang lại cho tôi năng lượng và động lực. Vì vậy, khi tôi sống ở…"
+    },
+    {
+      "id": 29,
+      "start": 346.12,
+      "end": 358.24,
+      "ru": "Санкт-Петербурге, у меня было мало энергии. Да, в Санкт-Петербурге правда очень мало солнечных дней,",
+      "vi": "…Saint Petersburg, tôi có rất ít năng lượng. Đúng vậy, ở Saint Petersburg thực sự có rất ít ngày nắng,"
+    },
+    {
+      "id": 30,
+      "start": 358.24,
+      "end": 367.879,
+      "ru": "а солнце — это очень важно для здоровья. Угу, это так. Кстати, а какую погоду ты не любишь?",
+      "vi": "mà ánh nắng lại rất quan trọng đối với sức khỏe. Ừ, đúng thế. Nhân tiện, bạn không thích kiểu thời tiết nào?"
+    },
+    {
+      "id": 31,
+      "start": 369.56,
+      "end": 379.519,
+      "ru": "Я ненавижу, когда дует сильный ветер. В такие дни неприятно выходить на улицу.",
+      "vi": "Tôi ghét khi gió thổi mạnh. Vào những ngày như vậy, ra ngoài trời thật khó chịu."
+    },
+    {
+      "id": 32,
+      "start": 380.36,
+      "end": 391.879,
+      "ru": "И я знаю, что многие ненавидят, когда идёт дождь. В такие дни многие не могут ничего делать,",
+      "vi": "Và tôi biết rằng nhiều người ghét những ngày mưa. Vào những ngày như vậy, nhiều người chẳng thể làm gì,"
+    },
+    {
+      "id": 33,
+      "start": 391.879,
+      "end": 403.159,
+      "ru": "только сидеть дома, смотреть фильмы или сериалы, но, кажется, это звучит не так плохо. Да, я тоже",
+      "vi": "ngoài việc ngồi ở nhà, xem phim hoặc phim bộ, nhưng có vẻ như điều đó cũng không tệ lắm. Đúng, tôi cũng…"
+    },
+    {
+      "id": 34,
+      "start": 403.15999999999997,
+      "end": 414.28,
+      "ru": "так думаю. Я думаю, иногда это важно делать тоже. Вопрос для вас: какая погода вам не нравится?",
+      "vi": "…nghĩ như vậy. Tôi nghĩ đôi khi làm như thế cũng rất cần thiết. Câu hỏi dành cho các bạn: Các bạn không thích kiểu thời tiết nào?"
+    }
+  ],
+  "vocabulary": [
+    {
+      "ru": "пого́да",
+      "vi": "thời tiết",
+      "note": "danh từ giống cái"
+    },
+    {
+      "ru": "прохла́дно",
+      "vi": "se lạnh, mát mẻ",
+      "note": "trạng từ trạng thái"
+    },
+    {
+      "ru": "хо́лодно",
+      "vi": "lạnh",
+      "note": "trạng từ trạng thái"
+    },
+    {
+      "ru": "жа́рко",
+      "vi": "nóng",
+      "note": "trạng từ trạng thái"
+    },
+    {
+      "ru": "тепло́",
+      "vi": "ấm áp",
+      "note": "trạng từ trạng thái"
+    },
+    {
+      "ru": "сне́г",
+      "vi": "tuyết",
+      "note": "danh từ giống đực"
+    },
+    {
+      "ru": "пе́рвый снег",
+      "vi": "tuyết đầu mùa",
+      "note": "cụm danh từ"
+    },
+    {
+      "ru": "осе́нь",
+      "vi": "mùa thu",
+      "note": "danh từ giống cái"
+    },
+    {
+      "ru": "зима́",
+      "vi": "mùa đông",
+      "note": "danh từ giống cái"
+    },
+    {
+      "ru": "весна́",
+      "vi": "mùa xuân",
+      "note": "danh từ giống cái"
+    },
+    {
+      "ru": "ле́то",
+      "vi": "mùa hè",
+      "note": "danh từ giống trung"
+    },
+    {
+      "ru": "октя́брь",
+      "vi": "tháng Mười",
+      "note": "danh từ giống đực"
+    },
+    {
+      "ru": "ноя́брь",
+      "vi": "tháng Mười Một",
+      "note": "danh từ giống đực"
+    },
+    {
+      "ru": "температу́ра",
+      "vi": "nhiệt độ",
+      "note": "danh từ giống cái"
+    },
+    {
+      "ru": "сре́дняя температу́ра",
+      "vi": "nhiệt độ trung bình",
+      "note": "cụm danh từ"
+    },
+    {
+      "ru": "кли́мат",
+      "vi": "khí hậu",
+      "note": "danh từ giống đực"
+    },
+    {
+      "ru": "регио́н",
+      "vi": "vùng, khu vực",
+      "note": "danh từ giống đực"
+    },
+    {
+      "ru": "родно́й го́род",
+      "vi": "quê hương, thành phố quê nhà",
+      "note": "cụm danh từ"
+    },
+    {
+      "ru": "иностра́нец",
+      "vi": "người nước ngoài",
+      "note": "danh từ giống đực"
+    },
+    {
+      "ru": "страна́",
+      "vi": "đất nước",
+      "note": "danh từ giống cái"
+    },
+    {
+      "ru": "солнце",
+      "vi": "mặt trời",
+      "note": "danh từ giống trung"
+    },
+    {
+      "ru": "со́лнечный",
+      "vi": "có nắng, đầy nắng",
+      "note": "tính từ"
+    },
+    {
+      "ru": "со́лнечные дни",
+      "vi": "những ngày nắng",
+      "note": "cụm danh từ số nhiều"
+    },
+    {
+      "ru": "све́тит со́лнце",
+      "vi": "mặt trời chiếu sáng",
+      "note": "cụm động từ"
+    },
+    {
+      "ru": "дождь",
+      "vi": "mưa",
+      "note": "danh từ giống đực"
+    },
+    {
+      "ru": "ве́тер",
+      "vi": "gió",
+      "note": "danh từ giống đực"
+    },
+    {
+      "ru": "си́льный ве́тер",
+      "vi": "gió mạnh",
+      "note": "cụm danh từ"
+    },
+    {
+      "ru": "ду́ет ве́тер",
+      "vi": "gió thổi",
+      "note": "cụm động từ"
+    },
+    {
+      "ru": "жа́ра",
+      "vi": "cái nóng, nắng nóng",
+      "note": "danh từ giống cái"
+    },
+    {
+      "ru": "пляж",
+      "vi": "bãi biển",
+      "note": "danh từ giống đực"
+    },
+    {
+      "ru": "мо́ре",
+      "vi": "biển",
+      "note": "danh từ giống trung"
+    },
+    {
+      "ru": "пла́вать",
+      "vi": "bơi",
+      "note": "động từ chưa hoàn thành"
+    },
+    {
+      "ru": "оде́жда",
+      "vi": "quần áo",
+      "note": "danh từ giống cái, không đếm được"
+    },
+    {
+      "ru": "удо́бный",
+      "vi": "thoải mái, tiện lợi",
+      "note": "tính từ"
+    },
+    {
+      "ru": "мороженое",
+      "vi": "kem",
+      "note": "danh từ giống trung"
+    },
+    {
+      "ru": "эне́ргия",
+      "vi": "năng lượng",
+      "note": "danh từ giống cái"
+    },
+    {
+      "ru": "мотива́ция",
+      "vi": "động lực",
+      "note": "danh từ giống cái"
+    },
+    {
+      "ru": "здоро́вье",
+      "vi": "sức khỏe",
+      "note": "danh từ giống trung"
+    },
+    {
+      "ru": "ненави́деть",
+      "vi": "ghét",
+      "note": "động từ chưa hoàn thành"
+    },
+    {
+      "ru": "нра́виться",
+      "vi": "thích, làm hài lòng",
+      "note": "động từ"
+    },
+    {
+      "ru": "похо́жий",
+      "vi": "giống, tương tự",
+      "note": "tính từ"
+    },
+    {
+      "ru": "дли́ться",
+      "vi": "kéo dài",
+      "note": "động từ chưa hoàn thành"
+    },
+    {
+      "ru": "неприя́тно",
+      "vi": "khó chịu",
+      "note": "trạng từ"
+    },
+    {
+      "ru": "выходи́ть на у́лицу",
+      "vi": "ra ngoài đường",
+      "note": "cụm động từ"
+    },
+    {
+      "ru": "сериа́л",
+      "vi": "phim bộ",
+      "note": "danh từ giống đực"
+    },
+    {
+      "ru": "кстати",
+      "vi": "nhân tiện",
+      "note": "trạng từ"
+    },
+    {
+      "ru": "наоборот",
+      "vi": "ngược lại",
+      "note": "trạng từ"
+    },
+    {
+      "ru": "комфо́ртно",
+      "vi": "dễ chịu, thoải mái",
+      "note": "trạng từ"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Thời tiết với trạng từ trạng thái",
+      "example": "В октябре прохла́дно. — Tháng Mười trời se lạnh. / Летом жа́рко. — Mùa hè trời nóng.",
+      "note": "Các từ холодно, тепло, жарко, прохладно thường dùng không cần chủ ngữ."
+    },
+    {
+      "title": "Hỏi thời tiết",
+      "example": "Какая пого́да? — Thời tiết thế nào? / Какая пого́да в твоём родном городе?",
+      "note": "Какая là dạng giống cái của какой, hòa hợp với погода."
+    },
+    {
+      "title": "Nhiệt độ",
+      "example": "Плюс 10 градусов. / Минус 30 градусов.",
+      "note": "plus = плюс; minus = минус. Градус thường đổi hình thức theo số: один градус, два градуса, пять градусов."
+    },
+    {
+      "title": "Nói về mùa",
+      "example": "зимой — vào mùa đông; летом — vào mùa hè; осенью — vào mùa thu; весной — vào mùa xuân.",
+      "note": "Đây là các dạng cách công cụ được dùng trong nghĩa thời gian."
+    },
+    {
+      "title": "Мне нравится / мне не нравится",
+      "example": "Мне нравится жаркая погода. — Tôi thích thời tiết nóng. / Мне не нравится, когда жарко. — Tôi không thích khi trời nóng.",
+      "note": "Cấu trúc nghĩa đen: điều gì đó làm tôi hài lòng. Danh từ/đại từ chỉ người nhận dùng cách 3: мне, тебе, ему…"
+    },
+    {
+      "title": "So sánh bằng похож на",
+      "example": "Климат там похож на климат в Перми. — Khí hậu ở đó giống khí hậu ở Perm.",
+      "note": "похож согласуется с chủ ngữ giống đực; похожа giống cái; похоже giống trung; похожи số nhiều."
+    },
+    {
+      "title": "Mệnh đề когда",
+      "example": "Мне не нравится, когда жарко. — Tôi không thích khi trời nóng.",
+      "note": "когда = khi; dùng để nối hai mệnh đề."
+    },
+    {
+      "title": "Động từ thời tiết",
+      "example": "Идёт снег. — Tuyết rơi. / Идёт дождь. — Trời mưa. / Дует ветер. — Gió thổi.",
+      "note": "Các kết hợp này nên học theo cụm, không dịch từng từ."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "Điền từ",
+      "q": "Зимой в Перми часто идёт _____.",
+      "answer": "снег"
+    },
+    {
+      "type": "Điền từ",
+      "q": "Летом в Испании очень _____.",
+      "answer": "жарко"
+    },
+    {
+      "type": "Chọn đáp án",
+      "q": "Какая _____ в твоём городе? (погода / погоду)",
+      "answer": "погода"
+    },
+    {
+      "type": "Dịch sang tiếng Nga",
+      "q": "Tôi không thích khi trời nóng.",
+      "answer": "Мне не нравится, когда жарко."
+    },
+    {
+      "type": "Dịch sang tiếng Nga",
+      "q": "Gió thổi mạnh.",
+      "answer": "Дует сильный ветер."
+    },
+    {
+      "type": "Tự nói",
+      "q": "Опишите погоду в вашем родном городе. — Hãy mô tả thời tiết ở quê bạn.",
+      "answer": "Gợi ý: Зимой…, Летом…, Осенью…, Весной…"
+    }
+  ]
+}

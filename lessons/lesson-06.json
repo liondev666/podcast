@@ -1,0 +1,406 @@
+{
+  "episode": 6,
+  "title": "Clothes in Russian",
+  "russianTitle": "Одежда",
+  "vietnameseTitle": "Quần áo",
+  "description": "Phong cách, mua sắm trực tuyến, thử đồ và quần áo mùa đông.",
+  "level": "A1–A2",
+  "audio": "../audio/lesson-06.mp3",
+  "duration": "8:53",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 10.479,
+      "ru": "Всем привет. Меня зовут Наташа. А меня зовут Катя.  И если вы изучаете русский язык, этот подкаст для",
+      "vi": "Xin chào mọi người. Tôi tên là Natasha, còn tôi tên là Katya. Nếu bạn đang học tiếng Nga..."
+    },
+    {
+      "start": 10.48,
+      "end": 33.12,
+      "ru": "вас. Сегодня мы будем говорить об одежде. Одежда  — это то, что мы носим: футболки, брюки, платья,",
+      "vi": "thì podcast này dành cho bạn. Hôm nay chúng ta nói về quần áo. Quần áo là những thứ chúng ta mặc: áo phông, quần dài, váy..."
+    },
+    {
+      "start": 33.119,
+      "end": 47.679,
+      "ru": "юбки. Катя, ты любишь покупать одежду? Очень  люблю. И это проблема. Для меня шопинг — это",
+      "vi": "váy. Katya, bạn có thích mua quần áo không? Rất thích. Và đó là vấn đề. Với tôi mua sắm..."
+    },
+    {
+      "start": 47.679,
+      "end": 60.159,
+      "ru": "как терапия. Если у меня плохое настроение, я иду  в магазин или, чаще, открываю сайт и смотрю одежду",
+      "vi": "giống như liệu pháp. Khi tâm trạng không tốt, tôi đến cửa hàng hoặc thường mở trang web xem quần áo."
+    },
+    {
+      "start": 60.159,
+      "end": 75.199,
+      "ru": "там. А я, наоборот, не очень люблю ходить по  магазинам. Там много людей, и мне сложно выбирать.",
+      "vi": "Còn tôi thì ngược lại, không thích đi cửa hàng lắm. Ở đó đông người và tôi khó chọn đồ."
+    },
+    {
+      "start": 75.2,
+      "end": 87.159,
+      "ru": "Угу. Я предпочитаю покупать одежду онлайн. Это  быстро и удобно. Угу, понимаю. Но онлайн ты не",
+      "vi": "Ừ. Tôi thích mua quần áo trực tuyến. Nhanh và tiện. Tôi hiểu. Nhưng mua online thì bạn..."
+    },
+    {
+      "start": 87.159,
+      "end": 98.719,
+      "ru": "можешь померить одежду. Померить — это надеть и  посмотреть, подходит эта одежда тебе или нет. Да,",
+      "vi": "không thể thử đồ. Thử đồ nghĩa là mặc vào để xem có vừa và hợp với bạn không. Đúng..."
+    },
+    {
+      "start": 98.719,
+      "end": 108.92,
+      "ru": "это правда. Иногда я заказываю платье, а потом  вижу, что оно мне мало, то есть слишком маленькое,",
+      "vi": "điều đó đúng. Đôi khi tôi đặt váy rồi thấy nó nhỏ quá..."
+    },
+    {
+      "start": 108.92,
+      "end": 118.56,
+      "ru": "или велико, то есть слишком большое.  Тогда мне нужно вернуть его в магазин. Да,",
+      "vi": "hoặc rộng quá. Khi đó tôi phải trả lại cửa hàng. Đúng, đó là vấn đề."
+    },
+    {
+      "start": 118.56,
+      "end": 131.0,
+      "ru": "это проблема. Кстати, а какой стиль ты любишь?  Что ты обычно носишь? Я люблю женственный стиль:",
+      "vi": "Nhân tiện, bạn thích phong cách nào? Bạn thường mặc gì? Tôi thích phong cách nữ tính..."
+    },
+    {
+      "start": 131.0,
+      "end": 144.039,
+      "ru": "блузки, платья, туфли. Но если я просто иду  в супермаркет, я надеваю футболку, джинсы",
+      "vi": "áo kiểu, váy và giày. Nhưng nếu chỉ đi siêu thị, tôi mặc áo phông, quần jeans..."
+    },
+    {
+      "start": 144.039,
+      "end": 157.56,
+      "ru": "и кроссовки. Дома мой стиль — это комфорт. Я  работаю дома, поэтому иногда весь день я в пижаме.",
+      "vi": "và giày thể thao. Ở nhà phong cách của tôi là thoải mái. Tôi làm việc tại nhà nên đôi khi cả ngày mặc đồ ngủ."
+    },
+    {
+      "start": 158.159,
+      "end": 171.68,
+      "ru": "Но на видео и на уроках, конечно, я в красивой  рубашке или в свитере. Это был очень популярный",
+      "vi": "Nhưng khi quay video và dạy học, tất nhiên tôi mặc áo sơ mi đẹp hoặc áo len. Đó là phong cách..."
+    },
+    {
+      "start": 171.68,
+      "end": 183.52,
+      "ru": "стиль во время ковида. Сверху рубашка, а  снизу пижама. Точно. А какой у тебя стиль?",
+      "vi": "rất phổ biến trong thời kỳ COVID: phía trên mặc sơ mi, phía dưới mặc đồ ngủ. Chính xác. Còn phong cách của bạn?"
+    },
+    {
+      "start": 184.96,
+      "end": 195.24,
+      "ru": "Я думаю, я люблю классический стиль. Мне нравятся  простые вещи: белая рубашка, чёрные брюки,",
+      "vi": "Tôi nghĩ mình thích phong cách cổ điển. Tôi thích những món đồ đơn giản: áo sơ mi trắng, quần đen..."
+    },
+    {
+      "start": 195.24,
+      "end": 207.52,
+      "ru": "юбка или платье. И да, я вообще обожаю платья.  Летом почти каждый день я ношу платье. Ну, потому",
+      "vi": "váy và đầm. Và tôi rất mê váy. Mùa hè gần như ngày nào tôi cũng mặc váy..."
+    },
+    {
+      "start": 207.52,
+      "end": 218.96,
+      "ru": "что в Албании очень жарко. Да. А какие цвета ты  любишь? Угу. Я люблю разные цвета. Иногда мне",
+      "vi": "vì ở Albania rất nóng. Còn bạn thích màu gì? Tôi thích nhiều màu. Đôi khi..."
+    },
+    {
+      "start": 218.96,
+      "end": 230.52,
+      "ru": "нравится белый, чёрный, а иногда красный, розовый.  И мне кажется, нужно пробовать разные цвета. А что",
+      "vi": "tôi thích trắng, đen, đôi khi đỏ, hồng. Tôi nghĩ nên thử nhiều màu khác nhau."
+    },
+    {
+      "start": 230.52,
+      "end": 242.28,
+      "ru": "ты любишь? Зависит от настроения. Иногда я люблю  яркие цвета: красный, синий, зелёный. Иногда мне",
+      "vi": "Tùy tâm trạng. Đôi khi tôi thích màu nổi bật như đỏ, xanh dương, xanh lá. Đôi khi tôi thích..."
+    },
+    {
+      "start": 242.28,
+      "end": 254.319,
+      "ru": "нравится бледный цвет в одежде. Я думаю, что важно  найти, что тебе идёт. Когда мы говорим «мне идёт»,",
+      "vi": "màu nhạt. Tôi nghĩ điều quan trọng là tìm màu sắc và kiểu đồ hợp với mình. Khi nói “hợp với tôi”..."
+    },
+    {
+      "start": 254.319,
+      "end": 266.12,
+      "ru": "это значит, что вещь хорошо смотрится на мне. Угу.  Да, это очень важно. И слушай, давай ещё поговорим",
+      "vi": "nghĩa là món đồ trông đẹp khi tôi mặc. Điều đó rất quan trọng. Nào, hãy nói thêm..."
+    },
+    {
+      "start": 266.12,
+      "end": 278.12,
+      "ru": "об одежде и погоде. Помнишь, мы говорили, что в  Перми и в Ульяновске зимой очень холодно. Конечно,",
+      "vi": "về quần áo và thời tiết. Bạn nhớ chúng ta nói mùa đông ở Perm và Ulyanovsk rất lạnh không?"
+    },
+    {
+      "start": 278.12,
+      "end": 291.36,
+      "ru": "зимой в России нужно носить тёплую одежду:  шапку, шарф, перчатки, тёплую куртку или шубу. И,",
+      "vi": "Tất nhiên, mùa đông ở Nga cần mặc quần áo ấm: mũ, khăn quàng, găng tay, áo khoác ấm hoặc áo lông..."
+    },
+    {
+      "start": 291.36,
+      "end": 302.68,
+      "ru": "конечно, зимние сапоги. Да, когда я жила в Перми,  зимой я всегда надевала много вещей. Сначала",
+      "vi": "và tất nhiên là bốt mùa đông. Khi sống ở Perm, mùa đông tôi luôn mặc rất nhiều lớp. Đầu tiên..."
+    },
+    {
+      "start": 302.68,
+      "end": 315.56,
+      "ru": "свитер, потом куртку, потом шарф, конечно, шапку.  И мне кажется, я всегда выглядела как капуста.",
+      "vi": "áo len, rồi áo khoác, khăn quàng và mũ. Tôi nghĩ lúc nào mình cũng trông như cây bắp cải."
+    },
+    {
+      "start": 315.56,
+      "end": 326.839,
+      "ru": "Да-да-да. У нас есть такое выражение: одет как  капуста. Да. А что ты носишь зимой в Албании?",
+      "vi": "Đúng rồi. Có cách nói “mặc như cây bắp cải”. Còn mùa đông ở Albania bạn mặc gì?"
+    },
+    {
+      "start": 326.839,
+      "end": 339.56,
+      "ru": "В Албании зимой не очень холодно, поэтому я ношу  пальто и шарф. Шапка мне почти никогда не нужна.",
+      "vi": "Ở Albania mùa đông không quá lạnh nên tôi mặc áo khoác dài và khăn quàng. Tôi hầu như không cần mũ."
+    },
+    {
+      "start": 339.56,
+      "end": 349.92,
+      "ru": "Да, в Испании тоже. Мои старые зимние сапоги  из России сейчас просто лежат в шкафу. Бедные",
+      "vi": "Ở Tây Ban Nha cũng vậy. Đôi bốt mùa đông cũ từ Nga của tôi giờ chỉ nằm trong tủ. Tội nghiệp đôi bốt."
+    },
+    {
+      "start": 349.92,
+      "end": 362.759,
+      "ru": "сапоги. Они не работают, они лежат. Нормально.  А, ну тогда ладно. У них отпуск, Да. Хорошо. Ну,",
+      "vi": "Chúng không làm việc, chỉ nằm đó. Không sao. Vậy chúng đang được nghỉ phép. Đúng rồi."
+    },
+    {
+      "start": 362.759,
+      "end": 374.879,
+      "ru": "кстати, о шкафе. Как часто ты покупаешь новую  одежду? Не очень часто. Может быть, раз в два или",
+      "vi": "Nhân nói về tủ quần áo, bạn thường mua quần áo mới bao lâu một lần? Không thường xuyên..."
+    },
+    {
+      "start": 374.879,
+      "end": 386.159,
+      "ru": "в три месяца. Я стараюсь покупать качественные  вещи, которые я буду носить долго. А ты? Мм,",
+      "vi": "có lẽ hai hoặc ba tháng một lần. Tôi cố mua đồ chất lượng để mặc lâu. Còn bạn?"
+    },
+    {
+      "start": 386.16,
+      "end": 397.48,
+      "ru": "я покупаю новую одежду чаще, чем ты. Может быть,  раз в месяц, но м… я стараюсь не покупать то,",
+      "vi": "Tôi mua quần áo mới thường xuyên hơn bạn, có lẽ mỗi tháng một lần, nhưng tôi cố..."
+    },
+    {
+      "start": 397.48,
+      "end": 408.6,
+      "ru": "что мне не нужно. Иногда я ещё покупаю вещи  в секонд-хенде. Секонд — это магазин, где, а…",
+      "vi": "không mua những thứ mình không cần. Đôi khi tôi còn mua đồ ở cửa hàng đồ cũ."
+    },
+    {
+      "start": 408.6,
+      "end": 421.16,
+      "ru": "есть вещи, которые уже носили раньше. Это хорошая  идея, потому что там можно найти интересные вещи,",
+      "vi": "Đồ second-hand là cửa hàng bán những món quần áo đã có người mặc trước đó. Ý tưởng hay..."
+    },
+    {
+      "start": 421.16,
+      "end": 432.68,
+      "ru": "эксклюзивные вещи, брендовые вещи. И часто  это дешевле. Да. Да. 100%. Ну а ты говорила,",
+      "vi": "vì có thể tìm được đồ thú vị, độc quyền và hàng hiệu. Và thường giá rẻ hơn."
+    },
+    {
+      "start": 432.68,
+      "end": 442.639,
+      "ru": "что любишь онлайн-шопинг. Какие онлайн-магазины  тебе нравятся? Что ты можешь порекомендовать? Если",
+      "vi": "Bạn nói thích mua sắm trực tuyến. Bạn thích cửa hàng online nào? Có thể giới thiệu không? Nếu..."
+    },
+    {
+      "start": 442.639,
+      "end": 454.0,
+      "ru": "честно, я использую разные сайты, но сейчас  я часто заказываю вещи на сайте ASOS или на",
+      "vi": "nói thật, tôi dùng nhiều trang web, nhưng hiện nay thường đặt đồ trên ASOS hoặc trang..."
+    },
+    {
+      "start": 454.0,
+      "end": 467.24,
+      "ru": "веб-сайте магазина Zara. Угу. Да, очень удобно,  что у них есть сайт. И в Албании тоже, конечно,",
+      "vi": "web của Zara. Rất tiện khi họ có website. Ở Albania cũng có Zara, nhưng tiếc là..."
+    },
+    {
+      "start": 467.24,
+      "end": 479.04,
+      "ru": "есть Zara, но мне очень жаль, что в Албании  нет сайта Amazon. Ну, он есть, но доставка,",
+      "vi": "Albania không có website Amazon. Có website nhưng phí giao hàng..."
+    },
+    {
+      "start": 479.04,
+      "end": 490.319,
+      "ru": "то есть транспортировка, стоит очень дорого. Я  скучаю по сервисам Ozon и Wildberries в России.",
+      "vi": "tức là vận chuyển, rất đắt. Tôi nhớ các dịch vụ Ozon và Wildberries ở Nga."
+    },
+    {
+      "start": 490.319,
+      "end": 502.639,
+      "ru": "А ты? Да, я тебя понимаю. Было очень классно, что  можно получить вещи иногда уже через 2 дня. Да,",
+      "vi": "Tôi hiểu bạn. Thật tuyệt khi đôi khi có thể nhận hàng chỉ sau hai ngày."
+    },
+    {
+      "start": 502.639,
+      "end": 511.36,
+      "ru": "и можно заказать несколько размеров,  чтобы померить перед покупкой. Это решает",
+      "vi": "Và có thể đặt vài kích cỡ để thử trước khi mua. Như vậy giải quyết..."
+    },
+    {
+      "start": 511.36,
+      "end": 527.68,
+      "ru": "проблему онлайн-магазинов. Да, это очень удобно.  Вопрос для вас: какую одежду вы любите носить?",
+      "vi": "vấn đề của mua sắm trực tuyến. Rất tiện. Câu hỏi dành cho các bạn: bạn thích mặc loại quần áo nào?"
+    }
+  ],
+  "vocab": [
+    {
+      "ru": "оде́жда",
+      "vi": "quần áo",
+      "note": "danh từ giống cái; dạng tập hợp"
+    },
+    {
+      "ru": "футбо́лка",
+      "vi": "áo phông",
+      "note": "danh từ giống cái"
+    },
+    {
+      "ru": "брю́ки",
+      "vi": "quần dài",
+      "note": "danh từ số nhiều"
+    },
+    {
+      "ru": "пла́тье",
+      "vi": "váy/đầm",
+      "note": "danh từ giống trung"
+    },
+    {
+      "ru": "ю́бка",
+      "vi": "chân váy",
+      "note": "danh từ giống cái"
+    },
+    {
+      "ru": "покупа́ть онла́йн",
+      "vi": "mua hàng trực tuyến",
+      "note": "cụm động từ"
+    },
+    {
+      "ru": "поме́рить",
+      "vi": "thử đồ",
+      "note": "động từ hoàn thành"
+    },
+    {
+      "ru": "подходи́ть",
+      "vi": "vừa; hợp",
+      "note": "động từ chưa hoàn thành"
+    },
+    {
+      "ru": "верну́ть",
+      "vi": "trả lại",
+      "note": "động từ hoàn thành"
+    },
+    {
+      "ru": "стиль",
+      "vi": "phong cách",
+      "note": "danh từ giống đực"
+    },
+    {
+      "ru": "женстве́нный",
+      "vi": "nữ tính",
+      "note": "tính từ"
+    },
+    {
+      "ru": "кроссо́вки",
+      "vi": "giày thể thao",
+      "note": "danh từ số nhiều"
+    },
+    {
+      "ru": "све́тер",
+      "vi": "áo len",
+      "note": "danh từ giống đực"
+    },
+    {
+      "ru": "шарф",
+      "vi": "khăn quàng",
+      "note": "danh từ giống đực"
+    },
+    {
+      "ru": "перча́тки",
+      "vi": "găng tay",
+      "note": "danh từ số nhiều"
+    },
+    {
+      "ru": "шу́ба",
+      "vi": "áo khoác lông",
+      "note": "danh từ giống cái"
+    },
+    {
+      "ru": "пальто́",
+      "vi": "áo khoác dài",
+      "note": "danh từ không biến cách"
+    },
+    {
+      "ru": "секонд-хе́нд",
+      "vi": "cửa hàng/đồ second-hand",
+      "note": "danh từ vay mượn"
+    }
+  ],
+  "patterns": [
+    {
+      "ru": "Мне нравится + danh từ / infinitive",
+      "vi": "Tôi thích…; chủ thể được thích ở cách 1, người thích ở cách 3."
+    },
+    {
+      "ru": "мне идёт…",
+      "vi": "…hợp với tôi / mặc lên trông đẹp."
+    },
+    {
+      "ru": "мне мало / велико",
+      "vi": "…quá chật / quá rộng đối với tôi."
+    },
+    {
+      "ru": "я предпочитаю + infinitive",
+      "vi": "Tôi thích/ưa làm gì hơn."
+    },
+    {
+      "ru": "раз в два месяца",
+      "vi": "hai tháng một lần."
+    },
+    {
+      "ru": "чтобы + infinitive",
+      "vi": "để…; diễn tả mục đích."
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "quần áo",
+      "answer": "одежда"
+    },
+    {
+      "prompt": "áo phông",
+      "answer": "футболка"
+    },
+    {
+      "prompt": "thử đồ",
+      "answer": "померить"
+    },
+    {
+      "prompt": "khăn quàng",
+      "answer": "шарф"
+    }
+  ]
+}

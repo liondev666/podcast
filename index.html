@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f8fc">
+<meta name="description" content="Russian Listening Lab – thư viện podcast luyện nghe tiếng Nga A1–A2, hội thoại, bản dịch, từ vựng trọng âm và bài tập.">
+<title>Russian Listening Lab | Học nghe tiếng Nga A1–A2</title>
+<style>
+:root{--ink:#16233d;--muted:#6b7890;--line:#e6eaf2;--paper:#f7f8fc;--white:#fff;--blue:#315fc8;--deep:#162c54;--green:#15845b;--shadow:0 14px 36px rgba(27,45,83,.07)}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{text-decoration:none;color:inherit}.wrap{width:min(1160px,calc(100% - 36px));margin:auto}
+header{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:#ffffffd9;backdrop-filter:blur(14px);position:sticky;top:0;z-index:10}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.04em}.mark{width:42px;height:42px;border-radius:14px;background:var(--deep);color:white;display:grid;place-items:center;font-size:20px}.brand small{display:block;letter-spacing:.16em;color:#7d8aa0;font-size:9px;margin-top:-2px}
+.navlinks{display:flex;gap:20px;color:#64718a;font-size:13px;font-weight:750}
+.hero{padding:62px 0 46px;background:radial-gradient(circle at 88% 20%,#e3ebff 0,transparent 24rem),linear-gradient(180deg,#fff 0,#f7f8fc 100%);border-bottom:1px solid var(--line)}
+.eyebrow{font-size:11px;font-weight:900;letter-spacing:.18em;color:var(--blue);text-transform:uppercase}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:35px}
+h1{font-size:clamp(36px,5.2vw,58px);line-height:1.06;letter-spacing:-.04em;margin:12px 0 16px;max-width:700px}
+.lead{font-size:17px;color:#65728a;max-width:660px}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 17px;border-radius:11px;font-weight:850;font-size:13px}.primary{background:var(--blue);color:white;box-shadow:0 8px 18px #315fc833}.outline{border:1px solid var(--line);background:#fff;color:#43516a}
+.hero-art{min-height:255px;border-radius:26px;background:linear-gradient(145deg,#14284d,#305a9b);color:#fff;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;box-shadow:0 24px 55px #1a376326}
+.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid #ffffff2b;border-radius:50%;width:280px;height:280px}.hero-art:after{width:390px;height:390px}
+.art-inner{position:relative;z-index:1;text-align:center}.art-symbol{font-size:75px;line-height:1}.art-inner strong{display:block;font-size:18px;margin-top:10px}.art-inner span{color:#c8d8fa;font-size:12px}
+main{padding:38px 0 60px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:18px}.section-head h2{font-size:26px;letter-spacing:-.025em;margin:0}.section-head p{margin:4px 0 0;color:var(--muted);font-size:13px}
+.stats{display:flex;gap:18px;flex-wrap:wrap;color:#6b7890;font-size:12px}.stats b{color:#1a2b4b;font-size:15px}
+.filters{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:22px 0 18px;flex-wrap:wrap}.search{border:1px solid var(--line);background:white;padding:11px 14px;border-radius:11px;min-width:min(340px,100%);font:inherit}.filter{border:1px solid var(--line);background:white;color:#5c6a82;border-radius:999px;padding:8px 13px;font-size:12px;font-weight:800;cursor:pointer}.filter.active{background:#eaf0ff;color:#254fae;border-color:#cfdcff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.lesson{background:white;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow);transition:transform .18s,box-shadow .18s;display:flex;flex-direction:column;min-height:260px}.lesson:hover{transform:translateY(-3px);box-shadow:0 18px 40px #1b2d5314}
+.cover{height:105px;padding:18px 20px;display:flex;align-items:flex-start;justify-content:space-between;position:relative;overflow:hidden}.cover:after{content:"";position:absolute;width:160px;height:160px;border:1px solid #ffffff55;border-radius:50%;right:-38px;top:-72px;box-shadow:0 0 0 18px #ffffff14}.ep{font-weight:900;font-size:12px;letter-spacing:.1em;color:#ffffffde}.icon{font-size:35px;z-index:1}.cover span{position:relative;z-index:1}
+.c1{background:linear-gradient(135deg,#1e3c72,#4777c9)}.c2{background:linear-gradient(135deg,#236b78,#45a79e)}.c3{background:linear-gradient(135deg,#b76a2b,#e0a14b)}.c4{background:linear-gradient(135deg,#2a7658,#55a77e)}.c5{background:linear-gradient(135deg,#6b4c9b,#9d7cc5)}.c6{background:linear-gradient(135deg,#a54f72,#d17b93)}.c7{background:linear-gradient(135deg,#a76f2f,#d5a44d)}.c8{background:linear-gradient(135deg,#426c98,#83a9cf)}
+.body{padding:17px 18px 18px;display:flex;flex-direction:column;flex:1}.tagrow{display:flex;gap:7px;align-items:center;flex-wrap:wrap}.tag{font-size:10px;font-weight:850;letter-spacing:.04em;color:#4261a2;background:#edf2ff;padding:4px 8px;border-radius:999px}.duration{font-size:11px;color:#8792a5}.body h3{margin:10px 0 2px;font-size:18px;line-height:1.25}.russian{font-size:13px;color:#52617a;font-weight:700}.body p{font-size:12px;color:var(--muted);margin:8px 0 17px;line-height:1.5}.open{margin-top:auto;display:flex;justify-content:space-between;align-items:center;color:var(--blue);font-weight:900;font-size:12px;border-top:1px solid #f0f2f6;padding-top:12px}
+.note{background:#fff;border:1px solid var(--line);border-radius:16px;padding:19px 20px;margin-top:24px;display:flex;gap:13px;align-items:flex-start}.note-icon{width:34px;height:34px;border-radius:11px;background:#ecf7f2;color:var(--green);display:grid;place-items:center;flex:none}.note p{margin:0;color:#68758c;font-size:13px}.note b{color:#263752}
+footer{border-top:1px solid var(--line);padding:24px 0 34px;color:#8792a5;font-size:12px}.footerrow{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.hero-grid{grid-template-columns:1fr .7fr}.hero-art{min-height:220px}}
+@media(max-width:650px){header{height:66px}.navlinks{display:none}.hero{padding:42px 0 32px}.hero-grid{grid-template-columns:1fr}.hero-art{min-height:160px}.art-symbol{font-size:48px}.grid{grid-template-columns:1fr}.section-head{display:block}.stats{margin-top:12px}.filters{align-items:stretch}.search{width:100%}}
+</style></head>
+<body>
+<header><div class="wrap" style="display:flex;align-items:center;justify-content:space-between;width:100%"><a class="brand" href="index.html"><span class="mark">Я</span><span>RUSSIAN LISTENING LAB<small>LISTEN • READ • REPEAT</small></span></a><nav class="navlinks"><a href="#lessons">Bài học</a><a href="#method">Cách học</a><a href="lessons/lesson-01.html">Bắt đầu học</a></nav></div></header>
+<section class="hero"><div class="wrap hero-grid"><div><div class="eyebrow">Russian podcast library · A1–A2</div><h1>Nghe tiếng Nga.<br>Hiểu từng câu.</h1><div class="lead">Thư viện podcast tiếng Nga dành cho người mới bắt đầu. Nghe hội thoại gốc, đọc phụ đề song ngữ, học từ vựng có trọng âm và luyện tập theo từng chủ đề.</div><div class="hero-actions"><a class="btn primary" href="#lessons">Khám phá bài học <span>→</span></a><a class="btn outline" href="lessons/lesson-01.html">Bắt đầu từ bài 1</a></div></div><div class="hero-art"><div class="art-inner"><div class="art-symbol">🎧</div><strong>Русский язык</strong><span>Everyday Russian · A1–A2</span></div></div></div></section>
+<main class="wrap" id="lessons"><div class="section-head"><div><div class="eyebrow">Your learning path</div><h2>Chọn bài hội thoại</h2><p>Mỗi bài gồm audio, hội thoại, bản dịch, từ vựng và bài tập.</p></div><div class="stats"><div><b>08</b><br>chủ đề</div><div><b>A1–A2</b><br>trình độ</div><div><b>Audio gốc</b><br>luyện nghe</div></div></div>
+<div class="filters"><input class="search" id="search" placeholder="Tìm bài học theo chủ đề…"><div style="display:flex;gap:7px;flex-wrap:wrap"><button class="filter active" data-level="all">Tất cả</button><button class="filter" data-level="A1–A2">A1–A2</button></div></div>
+<div class="grid" id="grid"></div>
+<div class="note" id="method"><div class="note-icon">✓</div><p><b>Cách học đề xuất:</b> nghe toàn bộ podcast một lượt để nắm ý chính; nghe lại từng đoạn, nhìn bản dịch khi cần; ghi nhớ từ mới theo trọng âm; cuối cùng tự trả lời câu hỏi ở phần bài tập. Các đoạn được đồng bộ theo mốc thời gian của phụ đề SRT gốc.</p></div></main>
+<footer><div class="wrap footerrow"><span>© Russian Listening Lab · Tài liệu tự học tiếng Nga</span><span>Được xây dựng từ các podcast slow Russian A1–A2</span></div></footer>
+<script>
+const lessons=[
+[1,"What’s Your Hobby?","О чём ты любишь?","Sở thích","Sở thích năng động, sáng tạo và trí tuệ.","🎨","c1","7:34"],
+[2,"Talk About the Weather","Поговорим о погоде","Thời tiết","Thời tiết, các mùa và khí hậu ở nhiều quốc gia.","🌦️","c2","7:05"],
+[3,"At the Supermarket","В супермаркете","Siêu thị","Thực phẩm, giá cả, giỏ hàng và thói quen mua sắm.","🛒","c3","8:46"],
+[4,"Health in Russian","О здоровье","Sức khỏe","Triệu chứng, lời khuyên và thói quen sống lành mạnh.","🩺","c4","7:37"],
+[5,"My Daily Routine","Мой распорядок дня","Lịch sinh hoạt","Buổi sáng, công việc, bữa ăn và cuối tuần.","☀️","c5","10:30"],
+[6,"Clothes in Russian","Одежда","Quần áo","Phong cách, mua sắm online và quần áo mùa đông.","🧥","c6","8:53"],
+[7,"Typical Breakfast","Типичный завтрак","Bữa sáng","Bữa sáng điển hình ở Nga, Tây Ban Nha và Albania.","🍳","c7","8:53"],
+[8,"Winter in Russia","Зима в России","Mùa đông ở Nga","Thời tiết lạnh, hoạt động mùa đông và Năm mới.","❄️","c8","8:52"]
+];
+const grid=document.getElementById('grid');let level='all';
+function render(){let q=document.getElementById('search').value.toLowerCase();grid.innerHTML='';lessons.filter(x=>(level==='all'||x[6]===level)&&x.slice(1,5).join(' ').toLowerCase().includes(q)).forEach(x=>{let card=document.createElement('a');card.className='lesson';card.href=`lessons/lesson-${String(x[0]).padStart(2,'0')}.html`;card.innerHTML=`<div class="cover ${x[6]}"><span class="ep">EPISODE ${String(x[0]).padStart(2,'0')}</span><span class="icon">${x[5]}</span></div><div class="body"><div class="tagrow"><span class="tag">A1–A2</span><span class="duration">${x[7]}</span></div><h3>${x[1]}</h3><div class="russian">${x[2]}</div><p>${x[4]}</p><div class="open"><span>Mở bài học</span><span>↗</span></div></div>`;grid.append(card);});}
+document.querySelectorAll('.filter').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));b.classList.add('active');level=b.dataset.level;render();});document.getElementById('search').addEventListener('input',render);render();
+</script>
+</body></html>

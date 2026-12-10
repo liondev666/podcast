@@ -1,0 +1,56 @@
+[
+  {
+    "episode": 1,
+    "page": "lessons/lesson-01.html",
+    "audio": "audio/lesson-01.mp3",
+    "title": "What’s Your Hobby?"
+  },
+  {
+    "episode": 2,
+    "page": "lessons/lesson-02.html",
+    "audio": "audio/lesson-02.mp3",
+    "title": "Talk About the Weather"
+  },
+  {
+    "episode": 3,
+    "page": "lessons/lesson-03.html",
+    "audio": "audio/lesson-03.mp3",
+    "title": "At the Supermarket",
+    "subtitle_blocks": 43
+  },
+  {
+    "episode": 4,
+    "page": "lessons/lesson-04.html",
+    "audio": "audio/lesson-04.mp3",
+    "title": "Health in Russian",
+    "subtitle_blocks": 35
+  },
+  {
+    "episode": 5,
+    "page": "lessons/lesson-05.html",
+    "audio": "audio/lesson-05.mp3",
+    "title": "My Daily Routine",
+    "subtitle_blocks": 48
+  },
+  {
+    "episode": 6,
+    "page": "lessons/lesson-06.html",
+    "audio": "audio/lesson-06.mp3",
+    "title": "Clothes in Russian",
+    "subtitle_blocks": 43
+  },
+  {
+    "episode": 7,
+    "page": "lessons/lesson-07.html",
+    "audio": "audio/lesson-07.mp3",
+    "title": "Typical Breakfast",
+    "subtitle_blocks": 44
+  },
+  {
+    "episode": 8,
+    "page": "lessons/lesson-08.html",
+    "audio": "audio/lesson-08.mp3",
+    "title": "Winter in Russia",
+    "subtitle_blocks": 46
+  }
+]

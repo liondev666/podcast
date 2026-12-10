@@ -1,0 +1,406 @@
+{
+  "episode": 3,
+  "title": "At the Supermarket",
+  "russianTitle": "В супермаркете",
+  "vietnameseTitle": "Mua sắm ở siêu thị",
+  "description": "Thực phẩm, giá cả, giỏ hàng và thói quen mua sắm.",
+  "level": "A1–A2",
+  "audio": "../audio/lesson-03.mp3",
+  "duration": "8:46",
+  "segments": [
+    {
+      "start": 0.24,
+      "end": 7.799,
+      "ru": "Всем привет. Меня зовут Наташа. А  меня зовут Катя. И если вы изучаете",
+      "vi": "Xin chào mọi người. Tôi tên là Natasha. Còn tôi tên là Katya. Và nếu bạn đang học tiếng Nga..."
+    },
+    {
+      "start": 7.799,
+      "end": 25.48,
+      "ru": "русский язык, этот подкаст для вас. Сегодня мы будем говорить о продуктах.",
+      "vi": "...thì podcast này dành cho bạn. Hôm nay chúng ta sẽ nói về thực phẩm."
+    },
+    {
+      "start": 25.48,
+      "end": 35.719,
+      "ru": "Продукты - это еда, которую мы покупаем  в магазине, супермаркете или на рынке.",
+      "vi": "Thực phẩm là những món ăn mà chúng ta mua ở cửa hàng, siêu thị hoặc chợ."
+    },
+    {
+      "start": 35.719,
+      "end": 46.159,
+      "ru": "Кстати, ты где обычно покупаешь продукты? Я  предпочитаю покупать продукты в супермаркете,",
+      "vi": "Nhân tiện, bạn thường mua thực phẩm ở đâu? Tôi thích mua ở siêu thị..."
+    },
+    {
+      "start": 46.159,
+      "end": 54.119,
+      "ru": "потому что там всегда большой выбор,  то есть много вариантов продуктов.",
+      "vi": "vì ở đó luôn có nhiều lựa chọn, tức là có rất nhiều loại sản phẩm."
+    },
+    {
+      "start": 54.119,
+      "end": 61.64,
+      "ru": "Иногда я покупаю овощи и фрукты в  маленьком магазине рядом с домом,",
+      "vi": "Đôi khi tôi mua rau và trái cây ở cửa hàng nhỏ gần nhà..."
+    },
+    {
+      "start": 61.64,
+      "end": 76.719,
+      "ru": "потому что там овощи и фрукты свежие. А ты? Я тоже  покупаю продукты в супермаркете. Часто и овощи,",
+      "vi": "vì rau quả ở đó tươi. Còn bạn thì sao? Tôi cũng mua thực phẩm ở siêu thị. Rau..."
+    },
+    {
+      "start": 76.719,
+      "end": 89.719,
+      "ru": "и фрукты я покупаю там, потому что мне не нравится  заходить в несколько магазинов, когда я покупаю",
+      "vi": "và trái cây tôi thường mua ở đó vì tôi không thích phải ghé nhiều cửa hàng khi mua sắm."
+    },
+    {
+      "start": 89.719,
+      "end": 100.519,
+      "ru": "продукты. Угу. Хорошо. Да, понимаю. А как часто  ты покупаешь продукты? Например, я люблю ездить в",
+      "vi": "Ừ, được rồi. Tôi hiểu. Bạn thường mua thực phẩm bao lâu một lần? Ví dụ, tôi thích đi..."
+    },
+    {
+      "start": 100.519,
+      "end": 112.159,
+      "ru": "один большой супермаркет в воскресенье и покупать  там продукты на всю неделю. А потом иногда,",
+      "vi": "đến một siêu thị lớn vào Chủ nhật và mua đồ ăn cho cả tuần. Sau đó đôi khi..."
+    },
+    {
+      "start": 112.159,
+      "end": 122.439,
+      "ru": "если мне что-то нужно, я могу пойти в маленький  супермаркет и купить это там. А ты как у тебя?",
+      "vi": "nếu cần thứ gì, tôi có thể đến siêu thị nhỏ và mua ở đó. Còn bạn thì sao?"
+    },
+    {
+      "start": 124.28,
+      "end": 139.28,
+      "ru": "Я хожу в супермаркет три-четыре раза в неделю и  делаю небольшие покупки. Мне не нравятся огромные,",
+      "vi": "Tôi đi siêu thị ba đến bốn lần một tuần và mua một ít đồ mỗi lần. Tôi không thích những siêu thị khổng lồ..."
+    },
+    {
+      "start": 139.28,
+      "end": 151.12,
+      "ru": "очень большие супермаркеты. Ты можешь потратить  много времени там. Угу. Это точно. Кстати, я люблю",
+      "vi": "rất lớn. Ở đó bạn có thể mất rất nhiều thời gian. Ừ, đúng vậy. Nhân tiện, tôi lại thích..."
+    },
+    {
+      "start": 151.12,
+      "end": 165.599,
+      "ru": "большие супермаркеты. Для меня это как шопинг.  Какой кошмар. Да, но ты права, там ты тратишь",
+      "vi": "siêu thị lớn. Với tôi, nó giống như đi mua sắm. Thật kinh khủng. Nhưng bạn nói đúng, ở đó bạn mất..."
+    },
+    {
+      "start": 165.599,
+      "end": 178.4,
+      "ru": "много времени. У меня есть вопрос. Так, какой?  Когда ты ходишь в супермаркет, ты смотришь на",
+      "vi": "nhiều thời gian. Tôi có một câu hỏi. Câu hỏi gì? Khi đi siêu thị, bạn có xem..."
+    },
+    {
+      "start": 178.4,
+      "end": 191.12,
+      "ru": "цены, ты покупаешь дорогие или дешёвые продукты?  Хороший вопрос. М, если я вижу, что какой-то",
+      "vi": "giá cả không? Bạn mua thực phẩm đắt hay rẻ? Câu hỏi hay. Nếu tôi thấy một món..."
+    },
+    {
+      "start": 191.12,
+      "end": 203.12,
+      "ru": "продукт стоит очень дорого, и это нелогично,  например, очень дорогой хлеб или дорогая курица,",
+      "vi": "có giá quá đắt và vô lý, chẳng hạn bánh mì hoặc thịt gà quá đắt..."
+    },
+    {
+      "start": 203.12,
+      "end": 216.52,
+      "ru": "я не буду покупать такой продукт. А ты? Я тоже,  но ещё я не буду покупать супердешёвый продукт.",
+      "vi": "thì tôi sẽ không mua. Còn bạn? Tôi cũng vậy, nhưng tôi cũng không mua sản phẩm siêu rẻ."
+    },
+    {
+      "start": 216.52,
+      "end": 230.36,
+      "ru": "Если что-то стоит очень дёшево, я думаю, что  это странно. Катя, расскажи, какие продукты",
+      "vi": "Nếu thứ gì rẻ bất thường, tôi thấy điều đó kỳ lạ. Katya, hãy kể xem bạn thường mua..."
+    },
+    {
+      "start": 230.36,
+      "end": 242.36,
+      "ru": "ты покупаешь чаще всего? Какие продукты в твоём  списке? Топ пять продуктов. Угу, классный вопрос.",
+      "vi": "những thực phẩm nào? Năm món hàng đầu trong danh sách của bạn là gì? Câu hỏi hay đấy."
+    },
+    {
+      "start": 243.56,
+      "end": 257.319,
+      "ru": "Я думаю, что мой топ-пять - это курица, белый сыр,  потому что его очень любит мой муж. Яйца, бананы",
+      "vi": "Tôi nghĩ năm món hàng đầu của tôi là thịt gà, phô mai trắng vì chồng tôi rất thích, trứng, chuối..."
+    },
+    {
+      "start": 257.319,
+      "end": 270.04,
+      "ru": "и творог. Творог - это как рикотта. Угу. Мне  кажется, ты ешь очень много белка, много протеина.",
+      "vi": "và творог (phô mai tươi kiểu Nga). Nó giống ricotta. Có vẻ bạn ăn nhiều protein: gà, творог, trứng."
+    },
+    {
+      "start": 270.72,
+      "end": 279.8,
+      "ru": "Курица, творог, яйца. Это очень полезные  продукты. Ну да, это правда так. Какой-то",
+      "vi": "Đó là những thực phẩm rất có ích. Đúng vậy. Danh sách của tôi khá lành mạnh..."
+    },
+    {
+      "start": 279.8,
+      "end": 290.24,
+      "ru": "очень полезный список, лист у меня. А, но,  конечно, иногда я покупаю чипсы, печенье,",
+      "vi": "nhưng tất nhiên đôi khi tôi mua khoai tây chiên, bánh quy, sô-cô-la..."
+    },
+    {
+      "start": 290.24,
+      "end": 300.319,
+      "ru": "шоколад и другие вредные продукты. Я думаю, это  неплохо. Это баланс. Да, да, я поддерживаю. Я с",
+      "vi": "và những món không lành mạnh khác. Tôi nghĩ không sao, quan trọng là cân bằng. Tôi đồng ý."
+    },
+    {
+      "start": 300.319,
+      "end": 314.839,
+      "ru": "тобой. Хорошо. А какой у тебя топ-пять продуктов?  У меня это морепродукты, например, рыба, яйца,",
+      "vi": "Thế năm món hàng đầu của bạn là gì? Với tôi là hải sản, ví dụ cá, trứng..."
+    },
+    {
+      "start": 314.839,
+      "end": 328.399,
+      "ru": "кефир, сыр и круасаны. Очень интересно.  Давай ещё поговорим о продуктовой корзине в",
+      "vi": "sữa kefir, phô mai và bánh sừng bò. Thú vị đấy. Hãy nói thêm về giỏ thực phẩm ở..."
+    },
+    {
+      "start": 328.399,
+      "end": 339.599,
+      "ru": "Испании и России. Продуктовая корзина - это твои  типичные продукты, которые ты часто покупаешь.",
+      "vi": "Tây Ban Nha và Nga. Giỏ thực phẩm là những món bạn thường xuyên mua."
+    },
+    {
+      "start": 339.6,
+      "end": 349.76,
+      "ru": "Твоя продуктовая корзина изменилась. В Испании  ты покупаешь не такие продукты, как в России.",
+      "vi": "Giỏ thực phẩm của bạn đã thay đổi. Ở Tây Ban Nha bạn mua những thứ khác với ở Nga."
+    },
+    {
+      "start": 350.92,
+      "end": 361.6,
+      "ru": "Да, я начала брать больше фруктов, потому что  здесь они очень вкусные и свежие. И, конечно,",
+      "vi": "Đúng vậy, tôi bắt đầu mua nhiều trái cây hơn vì ở đây chúng rất ngon và tươi. Tất nhiên..."
+    },
+    {
+      "start": 361.6,
+      "end": 374.72,
+      "ru": "здесь много экзотических фруктов, например, манго,  ананас, папая. В России они есть, но не всегда",
+      "vi": "ở đây có nhiều trái cây nhiệt đới như xoài, dứa, đu đủ. Ở Nga cũng có nhưng không phải lúc nào cũng ngọt."
+    },
+    {
+      "start": 374.72,
+      "end": 387.44,
+      "ru": "сладкие. И что ты начала покупать в Албании?  Угу. Я начала покупать зелень, то есть салат,",
+      "vi": "Thế ở Albania bạn bắt đầu mua gì? Tôi bắt đầu mua rau xanh: xà lách, rau rocket, rau bina."
+    },
+    {
+      "start": 387.439,
+      "end": 402.199,
+      "ru": "рукалу, шпинат. В России я никогда не ела салаты с  оливковым маслом. Я ела только майонезные салаты.",
+      "vi": "Ở Nga tôi chưa bao giờ ăn salad với dầu ô liu; tôi chỉ ăn salad trộn mayonnaise."
+    },
+    {
+      "start": 402.199,
+      "end": 414.039,
+      "ru": "Да. А в Албании оливковое масло не такое дорогое,  и оно очень вкусное, поэтому я готовлю салаты с",
+      "vi": "Ở Albania dầu ô liu không đắt như vậy và rất ngon, nên tôi làm salad với rau xanh."
+    },
+    {
+      "start": 414.04,
+      "end": 424.84,
+      "ru": "зеленью. Классно. У меня тоже есть такой эффект.  И теперь дома у меня тоже всегда есть оливковое",
+      "vi": "Hay đấy. Tôi cũng có thay đổi tương tự. Bây giờ ở nhà tôi lúc nào cũng có dầu ô liu."
+    },
+    {
+      "start": 424.839,
+      "end": 435.839,
+      "ru": "масло. Угу. Да, это классно. Давай ещё поговорим  о цене. Как ты думаешь, продукты в Испании дороже",
+      "vi": "Ừ, tuyệt. Hãy nói thêm về giá cả. Bạn nghĩ thực phẩm ở Tây Ban Nha đắt hơn..."
+    },
+    {
+      "start": 435.839,
+      "end": 448.439,
+      "ru": "или дешевле, чем в России? Я думаю, сейчас  продукты в Испании и в России стоят одинаково.",
+      "vi": "hay rẻ hơn ở Nga? Tôi nghĩ hiện nay giá thực phẩm ở Tây Ban Nha và Nga gần như bằng nhau."
+    },
+    {
+      "start": 449.12,
+      "end": 458.879,
+      "ru": "Потому что когда я заказываю продукты  онлайн родителям в российских супермаркетах,",
+      "vi": "Vì khi tôi đặt thực phẩm trực tuyến cho bố mẹ ở các siêu thị Nga..."
+    },
+    {
+      "start": 458.879,
+      "end": 471.56,
+      "ru": "я трачу одинаковую сумму денег на тот же набор  продуктов. И, конечно, есть вещи, которые стоят",
+      "vi": "tôi chi cùng một số tiền cho cùng một giỏ hàng. Tất nhiên có những thứ..."
+    },
+    {
+      "start": 471.56,
+      "end": 484.199,
+      "ru": "даже дешевле в Испании. Например, некоторые фрукты  или морепродукты. Угу. Угу. Я думаю, что продукты",
+      "vi": "thậm chí rẻ hơn ở Tây Ban Nha, chẳng hạn một số loại trái cây hoặc hải sản."
+    },
+    {
+      "start": 484.199,
+      "end": 493.079,
+      "ru": "в России дешевле, чем в Албании. Особенно  продукты, которые я люблю, например, кефир",
+      "vi": "Ừ. Tôi nghĩ thực phẩm ở Nga rẻ hơn ở Albania, đặc biệt là những món tôi thích..."
+    },
+    {
+      "start": 493.079,
+      "end": 504.279,
+      "ru": "или сливочное масло. Но, конечно, сезонные фрукты,  которые есть в Албании, стоят дешевле. Например,",
+      "vi": "như kefir hoặc bơ. Nhưng trái cây theo mùa ở Albania lại rẻ hơn, ví dụ..."
+    },
+    {
+      "start": 504.279,
+      "end": 521.199,
+      "ru": "вишня, персики, абрикосы. Интересно, я не знала  этого. Вопрос для вас. Какой у вас топ продуктов?",
+      "vi": "anh đào, đào và mơ. Thú vị thật, tôi không biết điều đó. Câu hỏi dành cho các bạn: năm món thực phẩm hàng đầu của bạn là gì?"
+    }
+  ],
+  "vocab": [
+    {
+      "ru": "проду́кты",
+      "vi": "thực phẩm, đồ ăn",
+      "note": "danh từ số nhiều; số ít продукт"
+    },
+    {
+      "ru": "супермарке́т",
+      "vi": "siêu thị",
+      "note": "danh từ giống đực"
+    },
+    {
+      "ru": "ры́нок",
+      "vi": "chợ",
+      "note": "danh từ giống đực"
+    },
+    {
+      "ru": "вы́бор",
+      "vi": "sự lựa chọn",
+      "note": "danh từ giống đực"
+    },
+    {
+      "ru": "све́жий",
+      "vi": "tươi",
+      "note": "tính từ; свежая, свежее"
+    },
+    {
+      "ru": "ово́щи",
+      "vi": "rau củ",
+      "note": "danh từ số nhiều"
+    },
+    {
+      "ru": "фру́кты",
+      "vi": "trái cây",
+      "note": "danh từ số nhiều"
+    },
+    {
+      "ru": "покупа́ть",
+      "vi": "mua",
+      "note": "động từ chưa hoàn thành"
+    },
+    {
+      "ru": "покупа́ть проду́кты",
+      "vi": "đi mua thực phẩm",
+      "note": "cụm động từ"
+    },
+    {
+      "ru": "дорого́й",
+      "vi": "đắt",
+      "note": "tính từ; дорогая, дорогое"
+    },
+    {
+      "ru": "дешёвый",
+      "vi": "rẻ",
+      "note": "tính từ; дешёвая, дешёвое"
+    },
+    {
+      "ru": "ку́рица",
+      "vi": "thịt gà; con gà mái",
+      "note": "danh từ giống cái"
+    },
+    {
+      "ru": "яйцо́",
+      "vi": "trứng",
+      "note": "danh từ giống trung; số nhiều яйца́"
+    },
+    {
+      "ru": "творо́г",
+      "vi": "phô mai tươi kiểu Nga",
+      "note": "danh từ giống đực"
+    },
+    {
+      "ru": "морепроду́кты",
+      "vi": "hải sản",
+      "note": "danh từ số nhiều"
+    },
+    {
+      "ru": "оливко́вое ма́сло",
+      "vi": "dầu ô liu",
+      "note": "cụm danh từ"
+    },
+    {
+      "ru": "продукто́вая корзи́на",
+      "vi": "giỏ thực phẩm thường mua",
+      "note": "cụm danh từ"
+    },
+    {
+      "ru": "сезо́нные фру́кты",
+      "vi": "trái cây theo mùa",
+      "note": "cụm danh từ"
+    }
+  ],
+  "patterns": [
+    {
+      "ru": "Я предпочитаю + infinitive",
+      "vi": "Tôi thích/ưu tiên làm việc gì hơn."
+    },
+    {
+      "ru": "потому что + câu",
+      "vi": "bởi vì…; dùng để giải thích lý do."
+    },
+    {
+      "ru": "мне не нравится + infinitive",
+      "vi": "Tôi không thích làm việc gì."
+    },
+    {
+      "ru": "дороже / дешевле, чем…",
+      "vi": "đắt hơn / rẻ hơn so với…"
+    },
+    {
+      "ru": "на всю неделю",
+      "vi": "cho cả tuần."
+    },
+    {
+      "ru": "я начала покупать…",
+      "vi": "Tôi đã bắt đầu mua…; прошедшее время giống cái."
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Tôi thích mua thực phẩm ở siêu thị.",
+      "answer": "покупать"
+    },
+    {
+      "prompt": "Sản phẩm rất đắt.",
+      "answer": "дорогой"
+    },
+    {
+      "prompt": "Rau quả tươi.",
+      "answer": "свежие"
+    },
+    {
+      "prompt": "giỏ thực phẩm",
+      "answer": "продуктовая корзина"
+    }
+  ]
+}

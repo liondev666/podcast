@@ -1,0 +1,358 @@
+{
+  "episode": 4,
+  "title": "Health in Russian",
+  "russianTitle": "О здоровье",
+  "vietnameseTitle": "Sức khỏe",
+  "description": "Triệu chứng, lời khuyên, sức khỏe thể chất và thói quen lành mạnh.",
+  "level": "A1–A2",
+  "audio": "../audio/lesson-04.mp3",
+  "duration": "7:37",
+  "segments": [
+    {
+      "start": 0.32,
+      "end": 6.08,
+      "ru": "Всем привет! Меня зовут Наташа! А меня зовут Катя,",
+      "vi": "Xin chào mọi người! Tôi tên là Natasha! Còn tôi là Katya..."
+    },
+    {
+      "start": 6.08,
+      "end": 16.119,
+      "ru": "и если вы изучаете русский  язык, этот подкаст для вас.",
+      "vi": "và nếu bạn đang học tiếng Nga thì podcast này dành cho bạn."
+    },
+    {
+      "start": 21.44,
+      "end": 34.079,
+      "ru": "Сейчас уже ноябрь, а в ноябре я часто болею,  потому что на улице и дома холодно и идёт",
+      "vi": "Bây giờ đã là tháng Mười Một, vào tháng này tôi thường bị ốm..."
+    },
+    {
+      "start": 34.079,
+      "end": 44.799,
+      "ru": "дождь. У меня болит горло, кашель и, может быть,  температура. Поэтому давай сегодня поговорим о",
+      "vi": "vì ngoài trời và trong nhà đều lạnh, trời lại mưa. Tôi đau họng, ho và có thể bị sốt. Vì vậy hôm nay hãy nói về sức khỏe."
+    },
+    {
+      "start": 44.799,
+      "end": 59.239,
+      "ru": "здоровье. Отличная тема. Давай. Кстати, здоровье  может быть физическое и психологическое. О чём ты",
+      "vi": "Chủ đề tuyệt vời. Sức khỏe có thể là thể chất và tâm lý. Hôm nay bạn muốn nói về điều gì?"
+    },
+    {
+      "start": 59.24,
+      "end": 70.48,
+      "ru": "хочешь поговорить сегодня? Сегодня мы поговорим  о физическом здоровье. Но если вам интересно,",
+      "vi": "Hôm nay chúng ta sẽ nói về sức khỏe thể chất. Nếu bạn quan tâm..."
+    },
+    {
+      "start": 70.48,
+      "end": 82.52,
+      "ru": "мы можем обсудить психологическое здоровье в  следующий раз. Напишите в комментариях. Итак,",
+      "vi": "chúng ta có thể thảo luận về sức khỏe tinh thần vào lần sau. Hãy viết bình luận nhé. Vậy..."
+    },
+    {
+      "start": 82.519,
+      "end": 94.599,
+      "ru": "физическое здоровье — это когда твой организм, все  органы и системы работают без проблем. Мы говорим:",
+      "vi": "Sức khỏe thể chất là khi cơ thể, tất cả các cơ quan và hệ thống hoạt động bình thường."
+    },
+    {
+      "start": 94.599,
+      "end": 108.959,
+      "ru": "«Я здоров» или «Я здорова, я не болею. У меня  ничего не болит». Как ты чувствуешь себя сегодня?",
+      "vi": "Chúng ta nói: “Tôi khỏe, tôi không bị ốm. Tôi không đau ở đâu cả.” Hôm nay bạn cảm thấy thế nào?"
+    },
+    {
+      "start": 108.959,
+      "end": 120.879,
+      "ru": "Если честно, сегодня у меня чуть-чуть болит  спина. Я думаю, я слишком много сидела и работала.",
+      "vi": "Nói thật là hôm nay lưng tôi hơi đau. Tôi nghĩ mình đã ngồi và làm việc quá nhiều."
+    },
+    {
+      "start": 122.439,
+      "end": 133.919,
+      "ru": "Понимаю. У меня тоже иногда болит спина после  работы. Да. А как ты чувствуешь себя сейчас?",
+      "vi": "Tôi hiểu. Đôi khi sau giờ làm lưng tôi cũng đau. Còn bây giờ bạn cảm thấy thế nào?"
+    },
+    {
+      "start": 134.599,
+      "end": 147.68,
+      "ru": "Сейчас? Сегодня у меня ничего не болит. Ура!  Тебе повезло. Хорошо, давай сыграем в одну игру.",
+      "vi": "Bây giờ ư? Hôm nay tôi không đau chỗ nào cả. Hoan hô! Bạn thật may mắn. Nào, hãy chơi một trò chơi."
+    },
+    {
+      "start": 148.199,
+      "end": 160.639,
+      "ru": "Я буду говорить симптомы, а ты будешь давать  рекомендации, что делать в этой ситуации. Давай.",
+      "vi": "Tôi sẽ nói các triệu chứng, còn bạn sẽ đưa ra lời khuyên nên làm gì trong tình huống đó. Được thôi."
+    },
+    {
+      "start": 160.639,
+      "end": 174.799,
+      "ru": "Что делать, если у тебя часто болит голова? Тебе  нужно пойти к врачу. А ещё нужно пить много воды",
+      "vi": "Nếu bạn thường xuyên đau đầu thì phải làm gì? Bạn cần đi khám bác sĩ, uống nhiều nước..."
+    },
+    {
+      "start": 174.8,
+      "end": 191.92,
+      "ru": "и отдыхать чаще. Хорошо. А что делать, если у тебя  простуда, температура, кашель и слабость? Тогда я",
+      "vi": "và nghỉ ngơi thường xuyên hơn. Tốt. Còn nếu bạn bị cảm, sốt, ho và mệt mỏi thì sao?"
+    },
+    {
+      "start": 191.919,
+      "end": 204.919,
+      "ru": "рекомендую лежать в кровати, пить тёплый чай с  мёдом и спать. А что делать, если у тебя болит",
+      "vi": "Tôi khuyên bạn nằm trên giường, uống trà ấm với mật ong và ngủ. Còn nếu bạn đau răng?"
+    },
+    {
+      "start": 204.919,
+      "end": 221.319,
+      "ru": "зуб? О нет! Тебе точно нужно пойти к стоматологу,  к дантисту. И ещё нужно выпить обезболивающее.",
+      "vi": "Ôi không! Bạn nhất định phải đến nha sĩ. Và cần uống thuốc giảm đau."
+    },
+    {
+      "start": 221.319,
+      "end": 234.28,
+      "ru": "Обезболивающее — это лекарство, которое убирает  боль. Спасибо, доктор, прекрасные рекомендации.",
+      "vi": "Thuốc giảm đau là loại thuốc làm giảm cơn đau. Cảm ơn bác sĩ, lời khuyên tuyệt vời."
+    },
+    {
+      "start": 234.28,
+      "end": 247.28,
+      "ru": "Всегда пожалуйста. Но всё это советы, когда  человек уже болеет и у него есть симптомы. А что",
+      "vi": "Lúc nào cũng sẵn lòng. Nhưng đó là lời khuyên khi một người đã bị ốm và có triệu chứng. Còn cần làm gì..."
+    },
+    {
+      "start": 247.28,
+      "end": 258.24,
+      "ru": "нужно делать, чтобы оставаться здоровым, то есть  продолжать не болеть? Отличный вопрос. Я читала",
+      "vi": "để giữ sức khỏe, tức là tiếp tục không bị ốm? Câu hỏi tuyệt vời. Tôi đã đọc..."
+    },
+    {
+      "start": 258.24,
+      "end": 269.68,
+      "ru": "журнал, и там было написано, что самое важное —  это спать 8 часов. Потому что, когда ты спишь,",
+      "vi": "một tạp chí viết rằng điều quan trọng nhất là ngủ đủ 8 tiếng. Vì khi bạn ngủ..."
+    },
+    {
+      "start": 269.68,
+      "end": 283.12,
+      "ru": "твой организм отдыхает, а это очень важно. Я  согласна с этим. Ещё нужно есть полезную еду.",
+      "vi": "cơ thể được nghỉ ngơi, điều đó rất quan trọng. Tôi đồng ý. Ngoài ra cần ăn thực phẩm lành mạnh."
+    },
+    {
+      "start": 283.12,
+      "end": 295.8,
+      "ru": "Например, фрукты, овощи, рыбу. А если вы редко  едите полезные продукты, тогда вам нужно пить",
+      "vi": "Ví dụ trái cây, rau, cá. Nếu bạn hiếm khi ăn thực phẩm có ích thì cần uống..."
+    },
+    {
+      "start": 295.8,
+      "end": 309.439,
+      "ru": "витамины. И ещё, я думаю, важна физическая  активность. Можно гулять в парке, ходить в",
+      "vi": "vitamin. Tôi cũng nghĩ hoạt động thể chất rất quan trọng. Bạn có thể đi dạo trong công viên, đến..."
+    },
+    {
+      "start": 309.439,
+      "end": 321.16,
+      "ru": "спортзал или заниматься спортом дома. Я уверена,  это очень помогает. Может быть, ещё полезно",
+      "vi": "phòng tập hoặc tập thể thao ở nhà. Tôi chắc chắn điều đó rất có ích. Có lẽ cũng nên..."
+    },
+    {
+      "start": 321.16,
+      "end": 333.6,
+      "ru": "отдыхать и не думать о работе, потому что стресс  негативно влияет на организм. «Влияет на» — это",
+      "vi": "nghỉ ngơi và đừng nghĩ về công việc vì căng thẳng ảnh hưởng tiêu cực đến cơ thể. “Ảnh hưởng đến” nghĩa là..."
+    },
+    {
+      "start": 333.6,
+      "end": 346.64,
+      "ru": "имеет негативный эффект. Классные рекомендации. С  одной стороны, это базовые вещи. С другой стороны,",
+      "vi": "có tác động tiêu cực. Những lời khuyên tuyệt vời. Một mặt, đây là những điều cơ bản..."
+    },
+    {
+      "start": 346.639,
+      "end": 359.479,
+      "ru": "трудно делать это всё регулярно. Катя, что ты  думаешь об этой фразе? «Если на улице холодно,",
+      "vi": "mặt khác, thật khó để thực hiện tất cả thường xuyên. Katya, bạn nghĩ sao về câu nói: “Trời lạnh..."
+    },
+    {
+      "start": 359.48,
+      "end": 371.48,
+      "ru": "то ты точно заболеешь, то ты точно будешь болеть».  Ты думаешь, это правда или миф? Мм, мне кажется,",
+      "vi": "thì chắc chắn bạn sẽ bị ốm”? Bạn nghĩ đó là sự thật hay chỉ là quan niệm sai?"
+    },
+    {
+      "start": 371.48,
+      "end": 383.6,
+      "ru": "что это правда, потому что я всегда болею в  холодную погоду. Да, есть такая тенденция,",
+      "vi": "Ừm, tôi nghĩ đó là sự thật vì tôi luôn bị ốm khi trời lạnh. Đúng là có xu hướng như vậy..."
+    },
+    {
+      "start": 383.6,
+      "end": 396.12,
+      "ru": "но на самом деле это миф, потому что мы можем  болеть и в жаркую погоду тоже. Чтобы заболеть,",
+      "vi": "nhưng thực ra đó là quan niệm sai, vì chúng ta cũng có thể bị ốm khi trời nóng. Để mắc bệnh..."
+    },
+    {
+      "start": 396.12,
+      "end": 408.079,
+      "ru": "обычно нужен вирус. Да, ты права. Я не подумала  об этом. Тогда у меня тоже есть для тебя вопрос.",
+      "vi": "thường cần có virus. Đúng, bạn nói đúng. Tôi đã không nghĩ đến điều đó. Tôi cũng có câu hỏi cho bạn."
+    },
+    {
+      "start": 408.639,
+      "end": 423.479,
+      "ru": "Ты согласна, что каждый человек должен пить  2 л воды в день? Нет, я слышала, что это миф,",
+      "vi": "Bạn có đồng ý rằng mỗi người cần uống 2 lít nước mỗi ngày không? Không, tôi nghe nói đó là quan niệm sai..."
+    },
+    {
+      "start": 423.48,
+      "end": 436.48,
+      "ru": "и у каждого человека есть своя норма. Не всем  нужно 2 л. Да, я тоже слышала об этом. Отлично.",
+      "vi": "mỗi người có nhu cầu riêng. Không phải ai cũng cần 2 lít. Tôi cũng nghe vậy. Tuyệt."
+    },
+    {
+      "start": 436.48,
+      "end": 452.08,
+      "ru": "Я думаю, что сейчас мы знаем чуть-чуть больше о  здоровье. Вопрос для вас. Как часто вы болеете?",
+      "vi": "Tôi nghĩ giờ chúng ta đã biết thêm một chút về sức khỏe. Câu hỏi dành cho các bạn: bạn thường bị ốm bao lâu một lần?"
+    }
+  ],
+  "vocab": [
+    {
+      "ru": "здоро́вье",
+      "vi": "sức khỏe",
+      "note": "danh từ giống trung"
+    },
+    {
+      "ru": "боле́ть",
+      "vi": "bị ốm; đau",
+      "note": "động từ chưa hoàn thành"
+    },
+    {
+      "ru": "боле́ть го́рло",
+      "vi": "đau họng",
+      "note": "cụm diễn đạt; thường dùng у меня болит горло"
+    },
+    {
+      "ru": "ка́шель",
+      "vi": "ho",
+      "note": "danh từ giống đực"
+    },
+    {
+      "ru": "температу́ра",
+      "vi": "nhiệt độ; sốt",
+      "note": "danh từ giống cái"
+    },
+    {
+      "ru": "симпто́м",
+      "vi": "triệu chứng",
+      "note": "danh từ giống đực"
+    },
+    {
+      "ru": "голова́",
+      "vi": "đầu",
+      "note": "danh từ giống cái"
+    },
+    {
+      "ru": "спина́",
+      "vi": "lưng",
+      "note": "danh từ giống cái"
+    },
+    {
+      "ru": "врач",
+      "vi": "bác sĩ",
+      "note": "danh từ giống đực"
+    },
+    {
+      "ru": "стоматоло́г",
+      "vi": "nha sĩ",
+      "note": "danh từ giống đực"
+    },
+    {
+      "ru": "обезбо́ливающее",
+      "vi": "thuốc giảm đau",
+      "note": "danh từ/tính từ được danh từ hóa"
+    },
+    {
+      "ru": "лежа́ть",
+      "vi": "nằm",
+      "note": "động từ chưa hoàn thành"
+    },
+    {
+      "ru": "отдыха́ть",
+      "vi": "nghỉ ngơi",
+      "note": "động từ chưa hoàn thành"
+    },
+    {
+      "ru": "по́лезная еда́",
+      "vi": "thức ăn có lợi, lành mạnh",
+      "note": "cụm danh từ"
+    },
+    {
+      "ru": "физи́ческая акти́вность",
+      "vi": "hoạt động thể chất",
+      "note": "cụm danh từ"
+    },
+    {
+      "ru": "стресс",
+      "vi": "căng thẳng",
+      "note": "danh từ giống đực"
+    },
+    {
+      "ru": "вирус",
+      "vi": "vi-rút",
+      "note": "danh từ giống đực"
+    },
+    {
+      "ru": "норма",
+      "vi": "mức chuẩn; định mức",
+      "note": "danh từ giống cái"
+    }
+  ],
+  "patterns": [
+    {
+      "ru": "У меня болит + danh từ",
+      "vi": "Tôi bị đau…: У меня болит голова / спина."
+    },
+    {
+      "ru": "У меня ничего не болит",
+      "vi": "Tôi không đau chỗ nào cả."
+    },
+    {
+      "ru": "Тебе нужно + infinitive",
+      "vi": "Bạn cần/phải làm gì."
+    },
+    {
+      "ru": "Я рекомендую + infinitive",
+      "vi": "Tôi khuyên nên làm gì."
+    },
+    {
+      "ru": "Чтобы + infinitive",
+      "vi": "Để làm gì: Чтобы оставаться здоровым…"
+    },
+    {
+      "ru": "влиять на + винительный падеж",
+      "vi": "ảnh hưởng đến: стресс влияет на организм."
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Tôi bị đau đầu.",
+      "answer": "голова"
+    },
+    {
+      "prompt": "Bạn cần đi khám bác sĩ.",
+      "answer": "врач"
+    },
+    {
+      "prompt": "thuốc giảm đau",
+      "answer": "обезболивающее"
+    },
+    {
+      "prompt": "sức khỏe thể chất",
+      "answer": "физическое здоровье"
+    }
+  ]
+}

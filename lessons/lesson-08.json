@@ -1,0 +1,434 @@
+{
+  "episode": 8,
+  "title": "Winter in Russia",
+  "russianTitle": "Зима в России",
+  "vietnameseTitle": "Mùa đông ở Nga",
+  "description": "Thời tiết lạnh, hoạt động mùa đông và truyền thống năm mới.",
+  "level": "A1–A2",
+  "audio": "../audio/lesson-08.mp3",
+  "duration": "8:52",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 11.0,
+      "ru": "Всем привет. Меня зовут Наташа. А меня зовут Катя.  И если вы изучаете русский язык, этот подкаст",
+      "vi": "Xin chào mọi người. Tôi tên là Natasha, còn tôi tên là Katya. Nếu bạn học tiếng Nga..."
+    },
+    {
+      "start": 11.0,
+      "end": 32.799,
+      "ru": "для вас. Сегодня уже декабрь. И это значит, что в  России наступила зима. Да-да, в России зима — это",
+      "vi": "thì podcast này dành cho bạn. Hôm nay đã là tháng Mười Hai. Điều đó có nghĩa là ở Nga mùa đông đã đến."
+    },
+    {
+      "start": 32.799,
+      "end": 41.899,
+      "ru": "декабрь, январь и февраль. Поэтому сегодня мы  будем говорить о зиме. Наташа, ты любишь зиму?",
+      "vi": "Đúng vậy, mùa đông ở Nga là tháng Mười Hai, tháng Một và tháng Hai. Vì vậy hôm nay chúng ta sẽ nói về mùa đông."
+    },
+    {
+      "start": 43.899,
+      "end": 55.099,
+      "ru": "Если честно, не очень. Ты знаешь, я очень  люблю жаркую погоду, солнце и море. Зимой",
+      "vi": "Thật lòng mà nói, tôi không thích mùa đông lắm. Bạn biết đấy, tôi rất thích thời tiết nóng, nắng và biển. Vào mùa đông..."
+    },
+    {
+      "start": 55.1,
+      "end": 66.599,
+      "ru": "мне всегда холодно, и у меня мало энергии.  А ты? А я очень люблю зиму, но русскую зиму,",
+      "vi": "tôi luôn thấy lạnh và ít năng lượng. Còn bạn? Tôi rất thích mùa đông, nhưng là mùa đông ở Nga..."
+    },
+    {
+      "start": 66.599,
+      "end": 76.599,
+      "ru": "когда много снега. Мне нравится, когда на  улице всё белое. И моя любимая погода — это",
+      "vi": "khi có nhiều tuyết. Tôi thích khi ngoài đường mọi thứ đều trắng xóa. Thời tiết yêu thích của tôi là..."
+    },
+    {
+      "start": 76.599,
+      "end": 91.099,
+      "ru": "солнце и мороз. Мороз — это когда очень холодно.  Например, −25°. Мне кажется, это очень красиво,",
+      "vi": "trời nắng và rét buốt. Rét buốt là khi trời rất lạnh, ví dụ âm 25 độ. Tôi thấy rất đẹp..."
+    },
+    {
+      "start": 91.099,
+      "end": 103.599,
+      "ru": "как в сказке. Сказка — это история для детей, где  есть магия. Да, это правда, красиво. И помнишь,",
+      "vi": "như trong truyện cổ tích. Truyện cổ tích là câu chuyện dành cho trẻ em có phép màu. Đúng vậy, rất đẹp."
+    },
+    {
+      "start": 103.599,
+      "end": 113.699,
+      "ru": "мы говорили, что в Перми и в Ульяновске зимой  может быть очень холодно. Да, очень холодно.",
+      "vi": "Bạn nhớ chúng ta từng nói ở Perm và Ulyanovsk mùa đông có thể rất lạnh không? Có, rất lạnh."
+    },
+    {
+      "start": 113.7,
+      "end": 124.293,
+      "ru": "Но для детей холод — это не проблема. Когда я  была маленькой, я часто гуляла на улице зимой",
+      "vi": "Nhưng với trẻ em cái lạnh không phải vấn đề. Khi còn nhỏ, mùa đông tôi thường đi dạo ngoài trời..."
+    },
+    {
+      "start": 124.293,
+      "end": 134.793,
+      "ru": "в мороз. И мы с друзьями катались на санках,  на коньках, играли в снежки, лепили снеговика.",
+      "vi": "khi trời rét. Tôi và bạn bè trượt xe tuyết, trượt băng, ném bóng tuyết và nặn người tuyết."
+    },
+    {
+      "start": 135.992,
+      "end": 147.293,
+      "ru": "Да, да, конечно, я тоже. Играть в снежки — это  когда ты делаешь из снега маленький шарик и",
+      "vi": "Đúng rồi. Chơi ném tuyết là khi bạn nặn một quả cầu tuyết nhỏ và ném vào bạn mình."
+    },
+    {
+      "start": 147.293,
+      "end": 162.093,
+      "ru": "бросаешь его в друга. А снеговик — это человек из  снега. У него есть глаза, нос — морковка и ведро",
+      "vi": "Người tuyết là một hình người làm bằng tuyết, có mắt, mũi bằng cà rốt và chiếc xô trên đầu."
+    },
+    {
+      "start": 162.092,
+      "end": 172.792,
+      "ru": "на голове. Угу, да. И я думаю, что в России часто  зимой люди катаются на коньках, потому что в любом",
+      "vi": "Tôi nghĩ ở Nga mùa đông mọi người thường trượt băng vì thành phố nào cũng có vài sân băng."
+    },
+    {
+      "start": 172.793,
+      "end": 182.693,
+      "ru": "городе есть несколько катков. Каток — это место,  где есть лёд, и люди могут кататься на коньках.",
+      "vi": "Sân băng là nơi có băng và mọi người có thể trượt băng. Nhưng tôi thích trượt tuyết hơn."
+    },
+    {
+      "start": 184.293,
+      "end": 195.992,
+      "ru": "Да, но я больше люблю кататься на лыжах. И в школе  зимой у нас были уроки физкультуры на лыжах. Да,",
+      "vi": "Ở trường, mùa đông chúng tôi có tiết thể dục trên ván trượt tuyết. Điều đó rất điển hình ở Nga."
+    },
+    {
+      "start": 195.992,
+      "end": 208.192,
+      "ru": "это очень типично для России. Я помню эти уроки и  помню, что это было ужасно. Холодно и некомфортно.",
+      "vi": "Tôi nhớ những tiết học ấy và nhớ rằng chúng thật kinh khủng: lạnh và không thoải mái."
+    },
+    {
+      "start": 209.092,
+      "end": 221.092,
+      "ru": "Мне жаль. Хорошо. Ну а какой твой любимый зимний  праздник? Конечно, это Новый год. Для меня это",
+      "vi": "Tôi rất tiếc. Ngày lễ mùa đông yêu thích của bạn là gì? Tất nhiên là Năm mới. Với tôi..."
+    },
+    {
+      "start": 221.092,
+      "end": 230.792,
+      "ru": "самый главный праздник. И в России Новый год  — это более важный праздник, чем Рождество.",
+      "vi": "đó là ngày lễ quan trọng nhất. Ở Nga Năm mới còn quan trọng hơn Giáng sinh."
+    },
+    {
+      "start": 232.492,
+      "end": 245.993,
+      "ru": "Да, это интересный факт для иностранцев. В России  сначала празднуют Новый год 31 декабря и потом",
+      "vi": "Đó là thông tin thú vị với người nước ngoài. Ở Nga mọi người đón Năm mới ngày 31 tháng 12, sau đó..."
+    },
+    {
+      "start": 245.993,
+      "end": 257.093,
+      "ru": "Рождество 7 января. А в Испании, где я сейчас  живу, конечно, главный праздник — это Рождество",
+      "vi": "đón Giáng sinh vào ngày 7 tháng 1. Còn ở Tây Ban Nha nơi tôi đang sống, ngày lễ chính là Giáng sinh..."
+    },
+    {
+      "start": 257.093,
+      "end": 265.694,
+      "ru": "25 декабря. Угу. А расскажи, пожалуйста,  как вы празднуете Новый год в Испании?",
+      "vi": "vào ngày 25 tháng 12. Hãy kể xem ở Tây Ban Nha các bạn đón Năm mới như thế nào?"
+    },
+    {
+      "start": 267.194,
+      "end": 280.294,
+      "ru": "Угу. Здесь есть интересная традиция. В 12  часов нужно съесть 12 виноградин. То есть когда",
+      "vi": "Ở đây có một truyền thống thú vị. Đúng 12 giờ đêm cần ăn 12 quả nho. Tức là khi..."
+    },
+    {
+      "start": 280.293,
+      "end": 292.593,
+      "ru": "бьют часы — «бом-бом», — ты ешь виноград. Одна  виноградина — один удар часов. Это очень быстро",
+      "vi": "đồng hồ điểm chuông, bạn ăn nho. Một quả nho ứng với một tiếng chuông. Việc này diễn ra rất nhanh..."
+    },
+    {
+      "start": 292.593,
+      "end": 304.293,
+      "ru": "и обычно очень смешно. Я представляю. Я знаю эту  традицию. Думаю, это правда очень интересно. А в",
+      "vi": "và thường rất buồn cười. Tôi hình dung ra rồi. Tôi biết truyền thống đó. Rất thú vị. Còn ở Nga..."
+    },
+    {
+      "start": 304.293,
+      "end": 319.693,
+      "ru": "России… Ой, привет, кот. А в России в 12 часов  люди пьют шампанское и загадывают желание.",
+      "vi": "lúc 12 giờ mọi người uống sâm panh và ước một điều ước."
+    },
+    {
+      "start": 319.694,
+      "end": 328.994,
+      "ru": "Загадывать желание — это значит думать о том,  что вы очень хотите, и верить, что это будет так.",
+      "vi": "Ước điều ước nghĩa là nghĩ về điều bạn rất mong muốn và tin rằng điều đó sẽ thành hiện thực."
+    },
+    {
+      "start": 330.994,
+      "end": 340.694,
+      "ru": "А что ещё обязательно нужно на Новый год в  России? Угу. Ну это, конечно, ёлка. Это подарки",
+      "vi": "Ở Nga còn cần có gì vào dịp Năm mới? Tất nhiên là cây thông Noel, quà tặng..."
+    },
+    {
+      "start": 340.694,
+      "end": 353.794,
+      "ru": "и салат оливье. А ещё мандарины. Для меня запах  мандаринов — это ассоциация с Новым годом. Да,",
+      "vi": "và salad Olivier. Còn có quýt nữa. Với tôi mùi quýt gợi nhớ đến Năm mới."
+    },
+    {
+      "start": 353.793,
+      "end": 366.094,
+      "ru": "согласна. И что ты любишь делать зимой в Албании?  М-м. Зимой в Албании не очень холодно, и снега в",
+      "vi": "Đúng vậy. Bạn thích làm gì vào mùa đông ở Albania? Ở Albania mùa đông không quá lạnh và tiếc là trong thành phố..."
+    },
+    {
+      "start": 366.096,
+      "end": 377.795,
+      "ru": "городе нет, к сожалению. Поэтому зимой я много  гуляю, хожу в кафе, сижу на террасе, пью горячий",
+      "vi": "không có tuyết. Vì vậy mùa đông tôi đi dạo nhiều, đến quán cà phê, ngồi ngoài sân hiên và uống sô-cô-la nóng."
+    },
+    {
+      "start": 377.795,
+      "end": 387.195,
+      "ru": "шоколад. Это приятно. И мне очень нравится,  что зимой здесь можно носить просто пальто.",
+      "vi": "Nghe thật dễ chịu. Tôi thích ở đây mùa đông chỉ cần mặc áo khoác dài."
+    },
+    {
+      "start": 390.096,
+      "end": 394.495,
+      "ru": "Да, это действительно очень  круто. Здесь, в Испании,",
+      "vi": "Ở Tây Ban Nha cũng vậy. Mùa đông tôi có thể đi dạo và ngồi ngoài sân hiên..."
+    },
+    {
+      "start": 394.495,
+      "end": 404.995,
+      "ru": "конечно, тоже. Зимой я могу гулять и сидеть на  террасе. Ну или я могу сидеть дома под пледом,",
+      "vi": "hoặc ngồi ở nhà dưới tấm chăn, uống trà và xem phim, xem phim bộ."
+    },
+    {
+      "start": 404.995,
+      "end": 415.995,
+      "ru": "пить чай и смотреть фильмы и сериалы. Плед — это  такое тёплое одеяло, которое лежит на диване.",
+      "vi": "Tấm chăn phủ là chiếc chăn ấm thường đặt trên ghế sofa. Nghe thật ấm cúng."
+    },
+    {
+      "start": 415.995,
+      "end": 424.695,
+      "ru": "Да, звучит очень уютно. Уютно — это  значит комфортно, приятно, спокойно.",
+      "vi": "Ấm cúng nghĩa là thoải mái, dễ chịu và yên bình. Nào, hãy nói thêm một chút..."
+    },
+    {
+      "start": 426.896,
+      "end": 433.996,
+      "ru": "И давай ещё немного поговорим о том,  что люди делают зимой. Угу, давай.",
+      "vi": "về những việc mọi người làm vào mùa đông. Được thôi."
+    },
+    {
+      "start": 435.596,
+      "end": 443.696,
+      "ru": "Говорят, что русские не едят мороженое  зимой. Это правда? Ну, конечно, есть люди,",
+      "vi": "Người ta nói người Nga không ăn kem vào mùa đông. Có đúng không? Tất nhiên vẫn có người..."
+    },
+    {
+      "start": 443.696,
+      "end": 453.796,
+      "ru": "которые обожают мороженое и могут есть его в любой  сезон. Но я точно не ем мороженое зимой. А ты?",
+      "vi": "rất thích kem và ăn kem vào bất cứ mùa nào. Nhưng tôi chắc chắn không ăn kem vào mùa đông. Còn bạn?"
+    },
+    {
+      "start": 455.196,
+      "end": 464.896,
+      "ru": "Я тоже не ем мороженое зимой. Зимой обычно  я хочу горячую еду и горячие напитки. Угу.",
+      "vi": "Tôi cũng không ăn kem vào mùa đông. Mùa đông tôi thường muốn ăn đồ nóng và uống đồ nóng."
+    },
+    {
+      "start": 466.295,
+      "end": 475.295,
+      "ru": "А ты согласна, что зимой люди хотят спать  больше? Да, я согласна. Особенно в России,",
+      "vi": "Bạn có đồng ý rằng mùa đông mọi người muốn ngủ nhiều hơn không? Tôi đồng ý. Đặc biệt ở Nga..."
+    },
+    {
+      "start": 475.295,
+      "end": 482.495,
+      "ru": "когда мало солнца, очень рано  темно, мне всегда хочется спать.",
+      "vi": "khi ít nắng và trời tối rất sớm, tôi luôn muốn ngủ."
+    },
+    {
+      "start": 484.396,
+      "end": 494.597,
+      "ru": "Да, согласна. И ещё одна фраза. Зимой нужно  меньше гулять, потому что организм должен",
+      "vi": "Đúng vậy. Còn một câu nữa: mùa đông nên đi dạo ít hơn vì cơ thể cần..."
+    },
+    {
+      "start": 494.596,
+      "end": 501.096,
+      "ru": "быть в тепле. Что ты думаешь об этом?  Нет, нет, нет. Я не согласна. Я думаю,",
+      "vi": "được giữ ấm. Bạn nghĩ sao? Không, tôi không đồng ý. Tôi nghĩ..."
+    },
+    {
+      "start": 501.096,
+      "end": 509.496,
+      "ru": "зимой тоже важно гулять, потому что нужен  свежий воздух. Просто нужно тепло одеваться.",
+      "vi": "mùa đông đi dạo cũng rất quan trọng vì chúng ta cần không khí trong lành. Chỉ cần mặc ấm."
+    },
+    {
+      "start": 510.896,
+      "end": 522.096,
+      "ru": "Да, я согласна. Я опять с тобой согласна.  Отлично. Вопрос для вас: а вы любите зиму? Почему?",
+      "vi": "Tôi đồng ý. Tôi lại đồng ý với bạn. Câu hỏi dành cho các bạn: bạn có thích mùa đông không? Vì sao?"
+    }
+  ],
+  "vocab": [
+    {
+      "ru": "зима́",
+      "vi": "mùa đông",
+      "note": "danh từ giống cái"
+    },
+    {
+      "ru": "снег",
+      "vi": "tuyết",
+      "note": "danh từ giống đực"
+    },
+    {
+      "ru": "сне́жный",
+      "vi": "có tuyết",
+      "note": "tính từ"
+    },
+    {
+      "ru": "морóз",
+      "vi": "sương giá; rét buốt",
+      "note": "danh từ giống đực"
+    },
+    {
+      "ru": "морóзный",
+      "vi": "lạnh giá",
+      "note": "tính từ"
+    },
+    {
+      "ru": "холо́д",
+      "vi": "cái lạnh",
+      "note": "danh từ giống đực"
+    },
+    {
+      "ru": "сказка",
+      "vi": "truyện cổ tích",
+      "note": "danh từ giống cái"
+    },
+    {
+      "ru": "ка́таться на са́нках",
+      "vi": "trượt xe tuyết",
+      "note": "cụm động từ"
+    },
+    {
+      "ru": "ка́таться на конька́х",
+      "vi": "trượt băng",
+      "note": "cụm động từ"
+    },
+    {
+      "ru": "игра́ть в сне́жки",
+      "vi": "ném bóng tuyết",
+      "note": "cụm động từ"
+    },
+    {
+      "ru": "снегови́к",
+      "vi": "người tuyết",
+      "note": "danh từ giống đực"
+    },
+    {
+      "ru": "ка́ток",
+      "vi": "sân trượt băng",
+      "note": "danh từ giống đực"
+    },
+    {
+      "ru": "лы́жи",
+      "vi": "ván trượt tuyết",
+      "note": "danh từ số nhiều"
+    },
+    {
+      "ru": "пра́здник",
+      "vi": "ngày lễ",
+      "note": "danh từ giống đực"
+    },
+    {
+      "ru": "Но́вый год",
+      "vi": "Năm mới",
+      "note": "tên ngày lễ"
+    },
+    {
+      "ru": "Рождество́",
+      "vi": "Lễ Giáng sinh",
+      "note": "danh từ giống trung"
+    },
+    {
+      "ru": "зага́дывать жела́ние",
+      "vi": "ước một điều ước",
+      "note": "cụm động từ"
+    },
+    {
+      "ru": "ёлка",
+      "vi": "cây thông Noel",
+      "note": "danh từ giống cái"
+    },
+    {
+      "ru": "пле́д",
+      "vi": "chăn phủ sofa",
+      "note": "danh từ giống đực"
+    },
+    {
+      "ru": "ую́тно",
+      "vi": "ấm cúng, dễ chịu",
+      "note": "trạng từ"
+    }
+  ],
+  "patterns": [
+    {
+      "ru": "Мне нравится, когда…",
+      "vi": "Tôi thích khi…"
+    },
+    {
+      "ru": "мне холодно / жарко",
+      "vi": "Tôi cảm thấy lạnh / nóng."
+    },
+    {
+      "ru": "кататься на + cách 6",
+      "vi": "trượt/đi bằng…: на санках, на коньках, на лыжах."
+    },
+    {
+      "ru": "загадывать желание",
+      "vi": "ước một điều ước."
+    },
+    {
+      "ru": "зимой / летом",
+      "vi": "vào mùa đông / mùa hè; trạng từ thời gian."
+    },
+    {
+      "ru": "нужно тепло одеваться",
+      "vi": "cần mặc ấm; одеваться là động từ phản thân."
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "mùa đông",
+      "answer": "зима"
+    },
+    {
+      "prompt": "tuyết",
+      "answer": "снег"
+    },
+    {
+      "prompt": "người tuyết",
+      "answer": "снеговик"
+    },
+    {
+      "prompt": "ước một điều ước",
+      "answer": "загадывать желание"
+    }
+  ]
+}
