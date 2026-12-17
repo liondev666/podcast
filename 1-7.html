@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#111c33"><title>Russian A1 Academy | Tiếng Nga A1</title>
+<meta name="theme-color" content="#111c33"><title>Russian A1 Academy V2.2 | Responsive</title>
 <style>
 :root{--navy:#111c33;--navy2:#1c2c4b;--blue:#3b63d9;--blue2:#eaf0ff;--cyan:#eaf8fb;--ink:#172238;--muted:#69758b;--line:#e4e9f1;--bg:#f4f6fa;--card:#fff;--green:#16835e;--greenbg:#e8f7f0;--red:#b63b45;--redbg:#fff0f1;--gold:#9a6b16;--goldbg:#fff8e8;--shadow:0 10px 30px rgba(19,35,67,.055)}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #9cb5ff;outline-offset:2px}
@@ -18,6 +18,148 @@ main{min-width:0}.view{display:none}.view.active{display:block}.page-head{displa
 .quiz-layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:15px}.quiz-question{font-size:30px;font-weight:850;margin:17px 0 8px}.quiz-options{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:16px 0}.option{background:#f7f9fc;border:1px solid var(--line);color:var(--ink);padding:12px;text-align:left;border-radius:11px;font-weight:650;font-size:13px}.option.correct{background:var(--greenbg);border-color:#8fd2b3;color:#13664b}.option.wrong{background:var(--redbg);border-color:#e6a5ac;color:#9c3441}.test-result{font-size:44px;font-weight:850;color:var(--blue)}.hide{display:none!important}.notice{padding:12px;border:1px solid #eadcae;background:#fff9e8;border-radius:12px;color:#6e551f;font-size:12px}.pill{font-size:10px;color:#54627a;background:#eef1f6;border-radius:20px;padding:4px 8px}.empty{padding:25px;text-align:center;color:var(--muted)}.bottom-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.bottom-links a{color:var(--blue);font-size:12px;text-decoration:none}
 @media(max-width:1000px){.layout{grid-template-columns:205px 1fr;gap:15px;padding:16px}.speak-grid,.quiz-layout{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:760px){.topbar{height:66px;padding:0 15px}.brand-name{font-size:15px}.top-right{display:none}.layout{display:block;padding:14px 12px 35px}.sidebar{height:auto;min-height:0;position:static;display:block;margin-bottom:14px;border-radius:13px;padding:8px;overflow-x:auto;white-space:nowrap}.side-label,.sidebar-bottom{display:none}.nav-btn{width:auto;display:inline-flex;margin:0 2px;padding:10px}.nav-btn .nav-ico{display:none}.page-head h1{font-size:23px}.page-head{align-items:flex-start;flex-direction:column}.hero{padding:20px}.hero h2{font-size:21px}.hero-meta{display:none}.lesson-grid{grid-template-columns:1fr}.vocab-layout{grid-template-columns:1fr}.word-stage{min-height:310px}.word-display{font-size:42px}.quiz-options{grid-template-columns:1fr}.panel{padding:15px}}
+
+
+/* ==========================================================
+   RESPONSIVE LAYOUT V2.2 – desktop, tablet, mobile
+   ========================================================== */
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{min-width:320px;max-width:100%;overflow-x:hidden}
+.app,.layout,main,.view,.panel,.hero,.speak-grid,.quiz-layout,.vocab-layout{min-width:0;max-width:100%}
+img,svg,video,canvas{max-width:100%;height:auto}
+button,select,input{max-width:100%;touch-action:manipulation}
+button{min-height:40px}
+.toolbar>*{min-width:0;max-width:100%}
+.page-head h1,.page-head p,.hero h2,.hero p,.lesson-card h3,.lesson-card p,.grammar-topic p,.notice,.info-box,.transcript{overflow-wrap:anywhere}
+.vocab-table,.vocab-table table{max-width:100%}
+.vocab-table{overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+.sidebar{min-width:0}
+.speak-word{font-size:clamp(30px,5vw,46px);overflow-wrap:anywhere}
+.speak-target{min-width:0}
+.speak-navigation .btn{white-space:normal}
+.grammar-content,.grammar-topic{min-width:0;overflow-wrap:anywhere}
+
+@media (max-width:1200px){
+  .layout{grid-template-columns:220px minmax(0,1fr);gap:18px;padding:20px 16px 42px}
+  .vocab-layout{grid-template-columns:minmax(0,1fr)}
+  .vocab-table{max-height:360px}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .speak-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:900px){
+  .layout{grid-template-columns:190px minmax(0,1fr);gap:14px;padding:16px 13px 36px}
+  .sidebar{padding:13px 9px}
+  .nav-btn{padding:10px 9px;font-size:13px;gap:8px}
+  .hero{padding:22px}
+  .hero h2{font-size:22px}
+  .panel{padding:17px}
+  .speak-grid,.quiz-layout{grid-template-columns:minmax(0,1fr)}
+  .speak-target{padding:22px}
+}
+@media (max-width:760px){
+  .topbar{height:auto;min-height:62px;padding:10px 14px;gap:10px}
+  .brand{min-width:0;gap:9px}
+  .brand-icon{width:38px;height:38px;flex:0 0 38px;font-size:19px}
+  .brand-name{font-size:14px;line-height:1.25;white-space:normal}
+  .brand-sub{font-size:9px;letter-spacing:.7px;line-height:1.3}
+  .top-right{display:none}
+  .layout{display:block;width:100%;padding:12px 12px 30px}
+  .sidebar{height:auto;min-height:0;position:relative;top:auto;display:flex;flex-direction:row;align-items:center;gap:5px;margin:0 0 14px;padding:7px;border-radius:13px;overflow-x:auto;overflow-y:hidden;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+  .side-label,.sidebar-bottom{display:none}
+  .nav-btn{flex:0 0 auto;width:auto;display:inline-flex;align-items:center;margin:0;padding:10px 11px;font-size:12px;white-space:nowrap}
+  .nav-btn .nav-ico{display:inline-block;width:auto;font-size:14px}
+  .nav-btn.active{box-shadow:inset 0 -3px #89a2ff}
+  main{width:100%}
+  .page-head{align-items:flex-start;flex-direction:column;gap:10px;margin-bottom:14px}
+  .page-head h1{font-size:clamp(21px,5vw,25px);line-height:1.2}
+  .page-head p{font-size:13px}
+  .hero{padding:19px;border-radius:16px;gap:8px}
+  .hero h2{font-size:21px}
+  .hero p{font-size:13px}
+  .hero-meta{display:none}
+  .hero:after{font-size:130px;right:4px;top:-35px}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .stat{padding:12px}
+  .stat-value{font-size:23px}
+  .lesson-grid{grid-template-columns:minmax(0,1fr)}
+  .vocab-layout{grid-template-columns:minmax(0,1fr);gap:12px}
+  .word-stage{min-height:290px;padding:20px 14px}
+  .word-display{font-size:clamp(34px,9vw,43px);overflow-wrap:anywhere}
+  .word-meaning{font-size:19px}
+  .word-category{max-width:44%;white-space:normal;text-align:right}
+  .word-actions{gap:7px;margin-top:16px}
+  .word-actions .btn,.word-nav .btn{flex:1 1 auto}
+  .word-nav{width:100%;gap:7px}
+  .toolbar{width:100%;align-items:stretch}
+  .toolbar .select,.toolbar input[type=search],.toolbar input[type=text]{flex:1 1 100%;width:100%;min-height:42px}
+  .category-row{gap:6px}
+  .chip{font-size:11px;padding:7px 10px}
+  .vocab-table{max-height:320px}
+  .vocab-table table{min-width:450px}
+  .speak-grid{grid-template-columns:minmax(0,1fr);gap:12px}
+  .speak-target{padding:20px 13px;border-radius:15px}
+  .speak-word{font-size:clamp(32px,9vw,44px);margin:12px 0}
+  .speak-actions{gap:7px;margin-top:14px}
+  .speak-actions .btn{flex:1 1 145px}
+  .mic{width:76px;height:76px}
+  .speak-navigation{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:7px;margin-top:16px}
+  .speak-navigation .btn{min-width:0;padding:10px 9px;font-size:12px}
+  .speak-position{min-width:65px;padding:9px 8px}
+  #repeatSpeakWord{grid-column:1/-1;justify-self:center;width:min(100%,210px)}
+  .score-circle{width:125px;height:125px}
+  .score-num{font-size:31px}
+  .quiz-layout{grid-template-columns:minmax(0,1fr)}
+  .quiz-options{grid-template-columns:minmax(0,1fr)}
+  .quiz-question{font-size:clamp(23px,7vw,29px);overflow-wrap:anywhere}
+  .grammar-search{width:100%;min-height:42px}
+  .grammar-chapter-head{padding:13px}
+  .grammar-content{padding:11px 13px}
+  .panel{padding:14px;border-radius:14px}
+  .notice,.info-box{font-size:12px;line-height:1.55}
+}
+@media (max-width:420px){
+  .topbar{padding:9px 11px}
+  .brand-name{font-size:13px}
+  .brand-sub{font-size:8px;letter-spacing:.45px}
+  .layout{padding:10px 9px 25px}
+  .sidebar{margin-bottom:11px}
+  .nav-btn{padding:9px 10px;font-size:11px}
+  .nav-btn .nav-ico{display:none}
+  .stats{gap:7px}
+  .stat{padding:10px}
+  .stat-label{font-size:11px}
+  .stat-value{font-size:21px}
+  .hero{padding:16px}
+  .hero h2{font-size:19px}
+  .word-stage{min-height:275px}
+  .word-index{left:12px;top:12px}
+  .word-category{right:10px;top:10px;font-size:9px}
+  .word-actions .btn{font-size:12px;padding:10px 9px}
+  .speak-navigation{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .speak-navigation .speak-position{grid-column:1/-1;grid-row:1;order:-1}
+  .speak-navigation .btn{width:100%;min-width:0}
+  #repeatSpeakWord{grid-column:1/-1;width:100%}
+  .speak-actions .btn{flex-basis:100%}
+  .vocab-table table{min-width:420px}
+}
+@media (max-width:350px){
+  .layout{padding-left:7px;padding-right:7px}
+  .panel{padding:11px}
+  .word-display,.speak-word{font-size:31px}
+  .nav-btn{padding:9px 8px}
+}
+@media (orientation:landscape) and (max-height:520px) and (max-width:900px){
+  .topbar{position:relative}
+  .sidebar{position:relative}
+  .word-stage{min-height:240px}
+  .speak-target{padding:15px}
+  .mic{width:64px;height:64px;margin:8px auto}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+
 </style></head>
 <body><div class="app">
 <header class="topbar"><div class="brand"><div class="brand-icon">АЯ</div><div><div class="brand-name">RUSSIAN A1 ACADEMY</div><div class="brand-sub">Học tiếng Nga theo giáo trình · Bài 1–7</div></div></div><div class="top-right"><span id="topProgressText">Tiến độ 0%</span><div class="top-progress"><i id="topProgressBar"></i></div><span>VI / RU</span></div></header>
